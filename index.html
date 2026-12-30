@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#103520">
+<title data-key="page_title">Система двух коридоров — таможенные правила России</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#17243b;background:#f5f9f6;line-height:1.6}
+a{color:inherit}
+header{background:#103520;color:white;position:sticky;top:0;z-index:100;box-shadow:0 5px 25px #0002}
+.navigation{max-width:1250px;margin:auto;padding:16px 25px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:19px;font-weight:800;text-decoration:none;white-space:nowrap}
+.logo span{color:#68d58a}
+.nav-links{display:flex;align-items:center;gap:23px}
+.nav-links a{text-decoration:none;color:#dce5f5;font-size:14px;transition:.2s}
+.nav-links a:hover{color:white}
+.menu-button{display:none;border:0;background:transparent;color:white;font-size:27px;cursor:pointer}
+.hero{background:radial-gradient(circle at 85% 20%,#2d7a4e 0,transparent 32%),linear-gradient(130deg,#103520,#1d5a3a);color:white;padding:105px 7% 100px}
+.hero-content{max-width:1150px;margin:auto}
+.eyebrow{display:inline-block;color:#a9ffc5;font-size:13px;font-weight:800;letter-spacing:2px;margin-bottom:20px}
+.hero h1{font-size:clamp(36px,6vw,65px);line-height:1.12;max-width:850px;margin-bottom:24px}
+.hero p{max-width:680px;color:#d3efd8;font-size:17px;margin-bottom:32px}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:13px}
+.button{display:inline-block;padding:14px 23px;border-radius:10px;font-weight:700;text-decoration:none;transition:.2s}
+.button-primary{background:#2d8a4e;color:white}
+.button-primary:hover{background:#247a40;transform:translateY(-2px)}
+.button-outline{border:1px solid #8dc9a6;color:white}
+.button-outline:hover{background:#ffffff18}
+.section{padding:85px 7%}
+.section-white{background:white}
+.section-heading{max-width:760px;margin:0 auto 45px;text-align:center}
+.section-label{color:#2d7a4e;font-size:12px;font-weight:800;letter-spacing:2px}
+.section-heading h2{font-size:clamp(28px,4vw,42px);line-height:1.2;margin:13px 0}
+.section-heading p{color:#68778e}
+.corridor-grid{max-width:1150px;margin:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:25px}
+.corridor-card{background:white;padding:35px;border-radius:22px;border:1px solid #e6eaf0;box-shadow:0 12px 35px #152b4b0b}
+.corridor-card.red{border-top:6px solid #e34d58}
+.corridor-card.green{border-top:6px solid #27a66a}
+.corridor-symbol{font-size:40px;margin-bottom:15px}
+.corridor-card h3{font-size:27px;margin-bottom:12px}
+.red h3{color:#d83f4b}
+.green h3{color:#20935d}
+.corridor-card p,.corridor-card li{color:#64748b;font-size:15px}
+.corridor-card ul{padding-left:20px;margin-top:15px}
+.corridor-card li{margin-bottom:9px}
+.corridor-card li.subitem{list-style-type:none;margin-left:25px;font-size:14px}
+.notice{max-width:1150px;margin:28px auto 0;padding:20px 23px;border-radius:13px;background:#eaf8f0;color:#1d5a3a;border:1px solid #b8e5c8}
+.steps{max-width:1000px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{background:#f5f9f6;padding:25px;border-radius:17px}
+.step-number{width:38px;height:38px;display:grid;place-items:center;background:#dceaff;color:#2d7a4e;border-radius:50%;font-weight:800;margin-bottom:15px}
+.step h3{font-size:17px;margin-bottom:8px}
+.step p{font-size:14px;color:#68778e}
+.rules-section{background:#f1f8f4}
+.rules-grid{max-width:1250px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.rule-card{background:white;border:1px solid #e3f3e8;border-radius:20px;padding:27px;box-shadow:0 8px 25px #14284b0d}
+.rule-icon{font-size:32px;margin-bottom:13px}
+.rule-card h3{font-size:20px;margin-bottom:12px}
+.rule-number{color:#2d7a4e;font-size:27px;font-weight:800;margin:10px 0}
+.rule-card p,.rule-card li{color:#64748b;font-size:14px;line-height:1.7}
+.rule-card ul{padding-left:19px;margin-top:12px}
+.rule-card li{margin-bottom:7px}
+.rule-note{background:#eaf8f0;padding:12px;border-radius:10px;margin-top:15px}
+.rules-warning{max-width:1250px;margin:28px auto 0;padding:22px;background:#fff3df;border:1px solid #f3d6a5;border-radius:15px;color:#80551c;line-height:1.7}
+.rules-sources{max-width:1250px;margin:30px auto 0}
+.rules-sources h3{margin-bottom:12px}
+.rules-sources a{display:inline-block;color:#2d7a4e;font-weight:700;margin:5px 18px 5px 0;text-decoration:none}
+.rules-sources a:hover{text-decoration:underline}
+.helper-box{max-width:850px;margin:auto;padding:35px;background:white;border-radius:22px;box-shadow:0 10px 35px #152b4b0d}
+.question{padding:20px 0;border-bottom:1px solid #e8edf4}
+.question:last-of-type{border-bottom:0}
+.question h3{font-size:17px;margin-bottom:13px}
+.answers{display:flex;flex-wrap:wrap;gap:10px}
+.answer{border:1px solid #d7dfeb;background:white;padding:10px 17px;border-radius:9px;cursor:pointer;color:#33445d;font-size:14px}
+.answer.selected{background:#e7f5ec;border-color:#2d8a4e;color:#1d5a3a;font-weight:700}
+.helper-submit{border:0;background:#2d7a4e;color:white;padding:14px 22px;border-radius:10px;font-weight:700;cursor:pointer;margin-top:22px;font-size:15px}
+.helper-submit:hover{background:#247a40}
+.helper-result{display:none;margin-top:22px;padding:20px;border-radius:12px;line-height:1.7}
+.helper-result.red-result{display:block;background:#fff0f0;color:#a52e38}
+.helper-result.green-result{display:block;background:#eaf8f0;color:#18764a}
+.faq-list{max-width:900px;margin:auto}
+.faq-item{background:white;border:1px solid #e6eaf0;border-radius:13px;margin-bottom:12px;overflow:hidden}
+.faq-question{width:100%;padding:20px;text-align:left;border:0;background:white;font-size:16px;font-weight:700;color:#17243b;cursor:pointer;display:flex;justify-content:space-between;gap:15px}
+.faq-answer{display:none;padding:0 20px 20px;color:#68778e;font-size:14px}
+.faq-item.open .faq-answer{display:block}
+footer{background:#103520;color:#d3efd8;padding:45px 7%;text-align:center}
+footer p{font-size:13px;color:#9ec2a8;margin-top:10px}
+
+.language-widget{position:fixed;right:22px;bottom:22px;z-index:1000}
+.language-main-button{width:58px;height:58px;border:0;border-radius:50%;background:#fff;box-shadow:0 5px 25px #0003;font-size:30px;cursor:pointer}
+.language-panel{display:none;position:absolute;right:0;bottom:70px;width:min(330px,calc(100vw - 30px));padding:17px;background:white;border-radius:18px;box-shadow:0 8px 35px #0003}
+.language-panel.open{display:block}
+.language-panel-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.language-panel-header strong{font-size:16px}
+.language-close{border:0;background:#edf1f7;border-radius:50%;width:30px;height:30px;font-size:20px;cursor:pointer}
+.language-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:4px}
+.language-option{width:100%;height:43px;border-radius:8px;border:2px solid #e3eaf3;background:#f7f9fc;font-size:14px;cursor:pointer;display:grid;place-items:center;transition:.15s;font-weight:bold;gap:5px;}
+.language-option:hover{transform:scale(1.05);border-color:#2d8a4e}
+.language-option.active{border:3px solid #2d8a4e;background:#e7f5ec;color:#1d5a3a}
+.language-status{font-size:12px;color:#64748b;margin-top:13px;min-height:18px;text-align:center;}
+
+@media(max-width:950px){
+.rules-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.steps{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:700px){
+.menu-button{display:block}
+.nav-links{display:none;position:absolute;top:65px;left:0;right:0;background:#103520;padding:20px 25px;flex-direction:column;align-items:flex-start;gap:18px}
+.nav-links.active{display:flex}
+.hero{padding:75px 6%}
+.section{padding:65px 6%}
+.corridor-grid,.rules-grid,.steps{grid-template-columns:1fr}
+.corridor-card,.helper-box{padding:25px}
+.language-grid{grid-template-columns:repeat(2,1fr);}
+}
+</style>
+</head>
+
+<body>
+<header>
+<nav class="navigation">
+<a class="logo" href="#home">ДВА <span data-key="logo_span">КОРИДОРА</span></a>
+<button class="menu-button" onclick="toggleMenu()" aria-label="Меню">☰</button>
+<div class="nav-links" id="navLinks">
+<a href="#about" onclick="closeMenu()" data-key="nav_about">О системе</a>
+<a href="#corridors" onclick="closeMenu()" data-key="nav_corridors">Коридоры</a>
+<a href="#process" onclick="closeMenu()" data-key="nav_process">Порядок действий</a>
+<a href="#rules" onclick="closeMenu()" data-key="nav_rules">Правила перевозки</a>
+<a href="#helper" onclick="closeMenu()" data-key="nav_helper">Помощник</a>
+<a href="#faq" onclick="closeMenu()" data-key="nav_faq">Вопросы</a>
+</div>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="hero-content">
+<span class="eyebrow" data-key="hero_eyebrow">ИНФОРМАЦИОННЫЙ ПРОЕКТ</span>
+<h1 data-key="hero_h1">Система двух коридоров на таможне</h1>
+<p data-key="hero_p">Разбираемся, чем отличаются красный и зелёный коридоры, какие товары нужно декларировать и какие правила важно знать перед вылетом из аэропорта России.</p>
+<div class="hero-buttons">
+<a class="button button-primary" href="#corridors" data-key="btn_primary">Узнать о коридорах</a>
+<a class="button button-outline" href="#rules" data-key="btn_outline">Правила перевозки</a>
+</div>
+</div>
+</section>
+
+<section class="section section-white" id="about">
+<div class="section-heading">
+<span class="section-label" data-key="about_label">О СИСТЕМЕ</span>
+<h2 data-key="about_h2">Что такое система двух коридоров?</h2>
+<p data-key="about_p">Это способ организации таможенного контроля, который помогает разделить пассажиров на тех, кому необходимо заявить о перевозимых товарах, и тех, у кого таких товаров нет.</p>
+</div>
+<div class="notice"><strong data-key="notice_strong">Обрати внимание:</strong> <span data-key="notice_text">красный и зелёный коридоры относятся к таможенному контролю. Они не заменяют регистрацию на рейс, паспортный контроль и досмотр службы авиационной безопасности. Не во всех аэропортах и пунктах пропуска организация контроля выглядит одинаково.</span></div>
+</section>
+
+<section class="section" id="corridors">
+<div class="section-heading">
+<span class="section-label" data-key="corr_label">ДВА ВАРИАНТА</span>
+<h2 data-key="corr_h2">Красный и зелёный коридоры</h2>
+<p data-key="corr_p">Выбор зависит от того, есть ли у пассажира товары или деньги, которые необходимо декларировать.</p>
+</div>
+<div class="corridor-grid">
+<article class="corridor-card red">
+<div class="corridor-symbol">🔴</div>
+<h3 data-key="red_h3">Красный коридор</h3>
+<p data-key="red_p">Предназначен для пассажиров, которым необходимо заполнить таможенную декларацию или сообщить таможенному инспектору сведения о перевозимых товарах.</p>
+<ul>
+<li data-key="red_li1">Товары, для которых обязательно декларирование (например, наличные свыше 10 000 $, оружие, культурные ценности).</li>
+<li class="subitem" data-key="red_li2">: Предметы, вывоз которых требует разрешительных документов (например, редкие растения, животные).</li>
+<li class="subitem" data-key="red_li3">: Культурные ценности, если для них нужны документы (например, антиквариат, иконы).</li>
+<li class="subitem" data-key="red_li4">: Наличные деньги и денежные инструменты в случаях, предусмотренных правилами декларирования (например, чеки, векселя).</li>
+<li class="subitem" data-key="red_li5">: Другие товары, подпадающие под ограничения вывоза (например, стратегически важные материалы).</li>
+</ul>
+</article>
+<article class="corridor-card green">
+<div class="corridor-symbol">🟢</div>
+<h3 data-key="green_h3">Зелёный коридор</h3>
+<p data-key="green_p">Предназначен для пассажиров, у которых нет товаров, подлежащих обязательному таможенному декларированию, и которые могут подтвердить это при необходимости.</p>
+<ul>
+<li data-key="green_li1">Личные вещи, не требующие декларирования (например, одежда, туалетные принадлежности).</li>
+<li class="subitem" data-key="green_li2">: Обычные предметы для личного пользования (например, телефон, ноутбук, фотоаппарат).</li>
+<li class="subitem" data-key="green_li3">: Товары, не подпадающие под ограничения вывоза (например, сувениры, книги).</li>
+<li class="subitem" data-key="green_li4">: Отсутствие товаров, для которых нужны разрешения (например, нет оружия, лекарств по рецепту).</li>
+</ul>
+</article>
+</div>
+<div class="notice" data-key="corr_notice">Проход через зелёный коридор означает заявление пассажира об отсутствии товаров, подлежащих таможенному декларированию. Если выбрал зелёный коридор, не переступай линию таможенного контроля — это граница, за которой начинается зона проверки. Если сомневаешься, лучше обратиться к сотруднику таможни до прохождения контроля.</div>
+</section>
+
+<section class="section section-white" id="process">
+<div class="section-heading">
+<span class="section-label" data-key="proc_label">ПОРЯДОК ДЕЙСТВИЙ</span>
+<h2 data-key="proc_h2">Как проходит таможенный контроль?</h2>
+<p data-key="proc_p">Основные этапы, которые полезно знать пассажиру.</p>
+</div>
+<div class="steps">
+<article class="step"><div class="step-number">1</div><h3 data-key="step1_h">Подготовка</h3><p data-key="step1_p">Проверь багаж, документы, правила вывоза перевозимых вещей и правила ввоза/вывоза товаров стран, которые собираешься посетить (например, узнай ограничения на алкоголь, табак, лекарства).</p></article>
+<article class="step"><div class="step-number">2</div><h3 data-key="step2_h">Проверка товаров</h3><p data-key="step2_p">Определи, есть ли среди вещей предметы, которые нужно декларировать или для которых нужны разрешения (например, оружие, культурные ценности, крупные суммы денег).</p></article>
+<article class="step"><div class="step-number">3</div><h3 data-key="step3_h">Выбор коридора</h3><p data-key="step3_p">Если требуется декларация — обратись в красный коридор. Если декларировать нечего — используй зелёный, если он предусмотрен.</p></article>
+<article class="step"><div class="step-number">4</div><h3 data-key="step4_h">Контроль</h3><p data-key="step4_p">При необходимости предъяви товары и документы сотруднику таможни (например, декларацию, разрешения, чеки).</p></article>
+</div>
+</section>
+
+<section class="section rules-section" id="rules">
+<div class="section-heading">
+<span class="section-label" data-key="rules_label">ПАМЯТКА ПАССАЖИРУ</span>
+<h2 data-key="rules_h2">Правила перевозки вещей при вылете из России</h2>
+<p data-key="rules_p">Основные ограничения на вывоз товаров и перевозку вещей в самолёте из российских аэропортов согласно таможенным указам и правилам.</p>
+</div>
+<div class="rules-grid">
+<article class="rule-card">
+<div class="rule-icon">💧</div><h3 data-key="r1_title">Жидкости в ручной клади</h3><div class="rule-number" data-key="r1_num">100 мл</div>
+<p data-key="r1_p">Максимальная вместимость одной ёмкости.</p>
+<ul>
+<li data-key="r1_li1">Жидкости, гели и аэрозоли должны быть в ёмкостях вместимостью не более 100 мл (например, шампунь, зубная паста, духи).</li>
+<li data-key="r1_li2">Все ёмкости помещаются в прозрачный закрывающийся пакет.</li>
+<li data-key="r1_li3">Объём пакета — не более 1 литра.</li>
+<li data-key="r1_li4">Один пакет на пассажира.</li>
+<li data-key="r1_li5">Ёмкость больше 100 мл не допускается, даже если она заполнена не полностью (например, бутылка 200 мл с 50 мл жидкости запрещена).</li>
+</ul>
+<p class="rule-note" data-key="r1_note">Для необходимых лекарств, специального питания и детского питания предусмотрены исключения (например, детское молоко, инсулин). Уточняй условия у авиакомпании.</p>
+</article>
+
+<article class="rule-card">
+<div class="rule-icon">💵</div><h3 data-key="r2_title">Иностранная наличная валюта</h3><div class="rule-number" data-key="r2_num">10 000 $</div>
+<p data-key="r2_p">Максимальный эквивалент иностранной наличной валюты, разрешённый к вывозу из России одним физическим лицом.</p>
+<ul>
+<li data-key="r2_li1">Сумма рассчитывается по официальному курсу Центрального банка России на дату вывоза (например, если везёшь 9000 €, это около 9800 $).</li>
+<li data-key="r2_li2">Ограничение распространяется и на несовершеннолетних (например, ребёнок тоже может везти не более 10 000 $).</li>
+<li data-key="r2_li3">Вывозить больше установленной суммы запрещено, даже если заполнить декларацию (например, 15 000 $ нельзя вывезти даже с декларацией).</li>
+</ul>
+</article>
+
+<article class="rule-card">
+<div class="rule-icon">💰</div><h3 data-key="r3_title">Декларирование наличных</h3><div class="rule-number" data-key="r3_num">Свыше 10 000 $</div>
+<p data-key="r3_p">При перемещении через таможенную границу ЕАЭС общая сумма наличных рублей и иностранной валюты учитывается для определения необходимости декларации.</p>
+<ul>
+<li data-key="r3_li1">Сумма рассчитывается в долларовом эквиваленте (например, 500 000 ₽ + 6000 € = общая сумма в $).</li>
+<li data-key="r3_li2">При превышении порога наличные деньги подлежат таможенному декларированию (например, если везёшь 12 000 $, нужно заполнить декларацию).</li>
+<li data-key="r3_li3">Декларация не отменяет запрет на вывоз иностранной наличной валюты сверх установленного лимита (например, 15 000 $ нельзя вывезти даже с декларацией).</li>
+</ul>
+</article>
+
+<article class="rule-card">
+<div class="rule-icon">🇷🇺</div><h3 data-key="r4_title">Российские рубли</h3><div class="rule-number" data-key="r4_num">Зависит от страны</div>
+<p data-key="r4_p">Общего ограничения на вывоз рублей для всех направлений нет, но для некоторых стран действуют специальные правила.</p>
+<ul>
+<li data-key="r4_li1">При вывозе в страны ЕАЭС, Азербайджан, Таджикистан и Узбекистан действует ограничение свыше 1 миллиона рублей на физическое лицо (например, в Казахстан можно везти до 1 млн ₽).</li>
+<li data-key="r4_li2">Предусмотрены отдельные исключения, в том числе при наличии банковских документов и выполнении условий по пункту пропуска (например, если есть справка из банка о переводе).</li>
+<li data-key="r4_li3">Перед поездкой проверь актуальные требования для страны назначения (например, узнай ограничения на сайте таможни).</li>
+</ul>
+</article>
+
+<article class="rule-card">
+<div class="rule-icon">🧳</div><h3 data-key="r5_title">Ручная кладь и багаж</h3><div class="rule-number" data-key="r5_num">По правилам авиакомпании</div>
+<p data-key="r5_p">Единого ограничения по весу для всех авиакомпаний нет.</p>
+<ul>
+<li data-key="r5_li1">Проверь допустимый вес ручной клади (например, обычно 5-10 кг).</li>
+<li data-key="r5_li2">Проверь размеры сумки или чемодана (например, 55x40x20 см).</li>
+<li data-key="r5_li3">Уточни норму зарегистрированного багажа в билете (например, 20-30 кг).</li>
+<li data-key="r5_li4">Правила зависят от авиакомпании и тарифа (например, лоукостеры могут не включать багаж).</li>
+</ul>
+</article>
+
+<article class="rule-card">
+<div class="rule-icon">💊</div><h3 data-key="r6_title">Лекарства</h3><div class="rule-number" data-key="r6_num">По необходимости</div>
+<p data-key="r6_p">Для отдельных препаратов действуют особые требования.</p>
+<ul>
+<li data-key="r6_li1">Для некоторых лекарств могут понадобиться рецепт или медицинские документы (например, для антибиотиков, психотропных средств).</li>
+<li data-key="r6_li2">Для препаратов с контролируемыми веществами предусмотрены специальные правила (например, для кодеинсодержащих лекарств нужен рецепт).</li>
+<li data-key="r6_li3">Проверь правила вывоза конкретного лекарства и требования страны назначения (например, узнай, разрешён ли препарат в стране прибытия).</li>
+</ul>
+</article>
+
+<article class="rule-card">
+<div class="rule-icon">🏺</div><h3 data-key="r7_title">Культурные ценности</h3><div class="rule-number" data-key="r7_num">Могут потребоваться разрешения</div>
+<p data-key="r7_p">Для вывоза отдельных предметов необходимы документы, Министерство культуры выдает соответствующий документ.</p>
+<ul>
+<li data-key="r7_li1">Некоторые старинные предметы искусства (например, картины, иконы старше 50 лет).</li>
+<li data-key="r7_li2">Антикварные вещи, имеющие культурное значение (например, старинная мебель, монеты).</li>
+<li data-key="r7_li3">Исторические документы и отдельные предметы коллекций (например, архивные материалы, филателия).</li>
+</ul>
+<p class="rule-note" data-key="r7_note">Не каждый старый предмет автоматически считается культурной ценностью. Требования зависят от конкретной вещи (например, для вывоза картины нужно заключение эксперта).</p>
+</article>
+
+<article class="rule-card">
+<div class="rule-icon">📦</div><h3 data-key="r8_title">Товары и личные вещи</h3><div class="rule-number" data-key="r8_num">Зависит от товара</div>
+<p data-key="r8_p">Не все вещи можно свободно вывозить за границу.</p>
+<ul>
+<li data-key="r8_li1">Для некоторых товаров действуют запреты или ограничения (например, оружие, наркотики).</li>
+<li data-key="r8_li2">Для отдельных категорий необходимы разрешительные документы (например, для оружия, редких животных).</li>
+<li data-key="r8_li3">Коммерческие партии могут требовать другого порядка оформления (например, если везёшь 10 одинаковых телефонов, это коммерческая партия).</li>
+<li data-key="r8_li4">Проверь ограничения для конкретного товара перед поездкой (например, узнай, можно ли везти алкоголь, табак).</li>
+</ul>
+</article>
+</div>
+
+<div class="rules-warning"><strong data-key="warning_strong">Важно!</strong> <span data-key="warning_text">Таможенные правила России, правила авиационной безопасности и требования страны назначения — это разные нормы. Разрешение на вывоз из России не означает автоматического разрешения на ввоз в другую страну. Вес багажа и некоторые условия перевозки устанавливает авиакомпания. Таможенные указы и правила постоянно обновляются, проверяй актуальную информацию перед поездкой.</span></div>
+
+<div class="rules-sources">
+<h3 data-key="sources_h3">Официальные источники для проверки правил</h3>
+<a href="https://customs.gov.ru/" target="_blank" rel="noopener" data-key="source_1">Федеральная таможенная служба</a>
+<a href="https://mintrans.gov.ru/" target="_blank" rel="noopener" data-key="source_2">Министерство транспорта России</a>
+<a href="https://www.cbr.ru/" target="_blank" rel="noopener" data-key="source_3">Центральный банк России</a>
+</div>
+</section>
+
+<section class="section section-white" id="helper">
+<div class="section-heading">
+<span class="section-label" data-key="helper_label">ИНТЕРАКТИВНАЯ ПОДСКАЗКА</span>
+<h2 data-key="helper_h2">Какой коридор выбрать?</h2>
+<p data-key="helper_p">Ответь на вопросы. Помощник даст предварительную подсказку, но не заменяет решение таможенного инспектора.</p>
+</div>
+<div class="helper-box">
+<div class="question"><h3 data-key="q1">1. Есть ли у тебя денежные средства свыше 10,000$ в эквиваленте?</h3><div class="answers" data-question="q1"><button class="answer" data-value="yes" data-key="ans_yes">Да</button><button class="answer" data-value="no" data-key="ans_no">Нет</button><button class="answer" data-value="unsure" data-key="ans_unsure">Не уверен</button></div></div>
+<div class="question"><h3 data-key="q2">2. Есть ли у тебя товары личного пользования стоимость которых превышает 10,000€?</h3><div class="answers" data-question="q2"><button class="answer" data-value="yes" data-key="ans_yes">Да</button><button class="answer" data-value="no" data-key="ans_no">Нет</button><button class="answer" data-value="unsure" data-key="ans_unsure">Не уверен</button></div></div>
+<div class="question"><h3 data-key="q3">3. Есть ли у тебя оружие, лечебные средства выданные по рецепту или культурные ценности?</h3><div class="answers" data-question="q3"><button class="answer" data-value="yes" data-key="ans_yes">Да</button><button class="answer" data-value="no" data-key="ans_no">Нет</button><button class="answer" data-value="unsure" data-key="ans_unsure">Не уверен</button></div></div>
+<button class="helper-submit" onclick="checkCorridor()" data-key="btn_helper">Получить подсказку</button>
+<div class="helper-result" id="helperResult"></div>
+</div>
+</section>
+
+<section class="section" id="faq">
+<div class="section-heading"><span class="section-label" data-key="faq_label">ЧАСТЫЕ ВОПРОСЫ</span><h2 data-key="faq_h2">Что ещё важно знать?</h2></div>
+<div class="faq-list">
+<div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)"><span data-key="faq1_q">Можно ли пройти через зелёный коридор, если я сомневаюсь?</span><span>＋</span></button><div class="faq-answer" data-key="faq1_a">Если не уверен, нужно ли декларировать вещь, обратись к сотруднику таможни до прохождения коридора. Не следует выбирать зелёный коридор наугад (например, если не знаешь, нужно ли декларировать антикварную вазу, лучше спросить).</div></div>
+<div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)"><span data-key="faq2_q">Нужно ли декларировать обычные личные вещи?</span><span>＋</span></button><div class="faq-answer" data-key="faq2_a">Обычные вещи для личного пользования обычно не требуют отдельной декларации (например, одежда, телефон, ноутбук). Однако для некоторых категорий товаров действуют специальные ограничения (например, если везёшь 5 одинаковых телефонов, это может быть коммерческая партия).</div></div>
+<div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)"><span data-key="faq3_q">Можно ли провезти бутылку воды в ручной клади?</span><span>＋</span></button><div class="faq-answer" data-key="faq3_a">По общему правилу для жидкостей в ручной клади действуют ёмкости не более 100 мл и общий прозрачный пакет объёмом до 1 литра (например, можно взять 10 флаконов по 100 мл). Исключения предусмотрены для некоторых необходимых лекарств и питания (например, детское молоко, инсулин).</div></div>
+<div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)"><span data-key="faq4_q">Можно ли вывезти больше 10 тысяч долларов, если задекларировать деньги?</span><span>＋</span></button><div class="faq-answer" data-key="faq4_a">Нет. Декларирование не отменяет действующий запрет на вывоз из России наличной иностранной валюты свыше эквивалента 10 тысяч долларов США на человека (например, 15 000 $ нельзя вывезти даже с декларацией).</div></div>
+<div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)"><span data-key="faq5_q">Одинаковые ли правила во всех аэропортах?</span><span>＋</span></button><div class="faq-answer" data-key="faq5_a">Основные федеральные требования действуют по всей России (например, правила декларирования денег одинаковы в Москве и Владивостоке), но нормы багажа устанавливают авиакомпании, а организация контроля и отдельные процедуры могут отличаться (например, в разных аэропортах может быть разное расположение коридоров).</div></div>
+</div>
+</section>
+</main>
+
+<footer>
+<h2 data-key="footer_h2">Система двух коридоров</h2>
+<p data-key="footer_p1">Информационный проект о таможенных правилах и перевозке вещей.</p>
+<p data-key="footer_p2">Материалы сайта носят ознакомительный характер. Перед поездкой проверяйте действующие официальные требования.</p>
+<p data-key="footer_p3">© 2026. Информационный проект.</p>
+</footer>
+
+<div class="language-widget">
+<button class="language-main-button" id="languageMainButton" aria-label="Выбрать язык">🌐</button>
+<div class="language-panel" id="languagePanel">
+<div class="language-panel-header">
+<strong data-key="lang_title">Выберите язык</strong>
+<button class="language-close" id="languageClose" aria-label="Закрыть">×</button>
+</div>
+<div class="language-grid" id="languageGrid"></div>
+<div class="language-status" id="languageStatus">Оригинальный русский язык</div>
+</div>
+</div>
+
+<script>
+/* МОБИЛЬНОЕ МЕНЮ */
+function toggleMenu(){ document.getElementById("navLinks").classList.toggle("active"); }
+function closeMenu(){ document.getElementById("navLinks").classList.remove("active"); }
+
+/* ИНТЕРАКТИВНЫЙ ПОМОЩНИК */
+const answers={};
+document.querySelectorAll(".answers").forEach(group=>{
+ const question=group.dataset.question;
+ group.querySelectorAll(".answer").forEach(button=>{
+  button.addEventListener("click",()=>{
+   group.querySelectorAll(".answer").forEach(item=>item.classList.remove("selected"));
+   button.classList.add("selected");
+   answers[question]=button.dataset.value;
+  });
+ });
+});
+
+function checkCorridor(){
+ const result=document.getElementById("helperResult");
+ const lang = currentLanguage;
+ const t = translations[lang];
+
+ if(!answers.q1||!answers.q2||!answers.q3){
+  result.className="helper-result red-result";
+  result.textContent = t.helper_alert;
+  return;
+ }
+
+ const needsAttention=Object.values(answers).some(value=> value==="yes"||value==="unsure");
+
+ if(needsAttention){
+  result.className="helper-result red-result";
+  result.innerHTML="<strong>"+t.helper_red_title+"</strong><br>"+t.helper_red_text;
+ }else{
+  result.className="helper-result green-result";
+  result.innerHTML="<strong>"+t.helper_green_title+"</strong><br>"+t.helper_green_text;
+ }
+}
+
+/* FAQ */
+function toggleFaq(button){
+ const item=button.parentElement;
+ const isOpen=item.classList.contains("open");
+ document.querySelectorAll(".faq-item").forEach(faq=>{
+  faq.classList.remove("open");
+  faq.querySelector(".faq-question span:last-child").textContent="＋";
+ });
+ if(!isOpen){
+  item.classList.add("open");
+  button.querySelector("span:last-child").textContent="−";
+ }
+}
+
+/* =========================================
+   ПОЛНЫЙ ОФФЛАЙН СЛОВАРЬ (БЕЗ СОКРАЩЕНИЙ)
+   ========================================= */
+const translations = {
+ ru: {
+  page_title: "Система двух коридоров — таможенные правила России",
+  logo_span: "КОРИДОРА",
+  nav_about: "О системе", nav_corridors: "Коридоры", nav_process: "Порядок действий",
+  nav_rules: "Правила перевозки", nav_helper: "Помощник", nav_faq: "Вопросы",
+  hero_eyebrow: "ИНФОРМАЦИОННЫЙ ПРОЕКТ",
+  hero_h1: "Система двух коридоров на таможне",
+  hero_p: "Разбираемся, чем отличаются красный и зелёный коридоры, какие товары нужно декларировать и какие правила важно знать перед вылетом из аэропорта России.",
+  btn_primary: "Узнать о коридорах", btn_outline: "Правила перевозки",
+  about_label: "О СИСТЕМЕ", about_h2: "Что такое система двух коридоров?",
+  about_p: "Это способ организации таможенного контроля, который помогает разделить пассажиров на тех, кому необходимо заявить о перевозимых товарах, и тех, у кого таких товаров нет.",
+  notice_strong: "Обрати внимание:",
+  notice_text: "красный и зелёный коридоры относятся к таможенному контролю. Они не заменяют регистрацию на рейс, паспортный контроль и досмотр службы авиационной безопасности. Не во всех аэропортах и пунктах пропуска организация контроля выглядит одинаково.",
+  corr_label: "ДВА ВАРИАНТА", corr_h2: "Красный и зелёный коридоры",
+  corr_p: "Выбор зависит от того, есть ли у пассажира товары или деньги, которые необходимо декларировать.",
+  red_h3: "Красный коридор", red_p: "Предназначен для пассажиров, которым необходимо заполнить таможенную декларацию или сообщить таможенному инспектору сведения о перевозимых товарах.",
+  red_li1: "Товары, для которых обязательно декларирование (например, наличные свыше 10 000 $, оружие, культурные ценности).",
+  red_li2: ": Предметы, вывоз которых требует разрешительных документов (например, редкие растения, животные).",
+  red_li3: ": Культурные ценности, если для них нужны документы (например, антиквариат, иконы).",
+  red_li4: ": Наличные деньги и денежные инструменты в случаях, предусмотренных правилами декларирования (например, чеки, векселя).",
+  red_li5: ": Другие товары, подпадающие под ограничения вывоза (например, стратегически важные материалы).",
+  green_h3: "Зелёный коридор", green_p: "Предназначен для пассажиров, у которых нет товаров, подлежащих обязательному таможенному декларированию, и которые могут подтвердить это при необходимости.",
+  green_li1: "Личные вещи, не требующие декларирования (например, одежда, туалетные принадлежности).",
+  green_li2: ": Обычные предметы для личного пользования (например, телефон, ноутбук, фотоаппарат).",
+  green_li3: ": Товары, не подпадающие под ограничения вывоза (например, сувениры, книги).",
+  green_li4: ": Отсутствие товаров, для которых нужны разрешения (например, нет оружия, лекарств по рецепту).",
+  corr_notice: "Проход через зелёный коридор означает заявление пассажира об отсутствии товаров, подлежащих таможенному декларированию. Если выбрал зелёный коридор, не переступай линию таможенного контроля — это граница, за которой начинается зона проверки. Если сомневаешься, лучше обратиться к сотруднику таможни до прохождения контроля.",
+  proc_label: "ПОРЯДОК ДЕЙСТВИЙ", proc_h2: "Как проходит таможенный контроль?", proc_p: "Основные этапы, которые полезно знать пассажиру.",
+  step1_h: "Подготовка", step1_p: "Проверь багаж, документы, правила вывоза перевозимых вещей и правила ввоза/вывоза товаров стран, которые собираешься посетить (например, узнай ограничения на алкоголь, табак, лекарства).",
+  step2_h: "Проверка товаров", step2_p: "Определи, есть ли среди вещей предметы, которые нужно декларировать или для которых нужны разрешения (например, оружие, культурные ценности, крупные суммы денег).",
+  step3_h: "Выбор коридора", step3_p: "Если требуется декларация — обратись в красный коридор. Если декларировать нечего — используй зелёный, если он предусмотрен.",
+  step4_h: "Контроль", step4_p: "При необходимости предъяви товары и документы сотруднику таможни (например, декларацию, разрешения, чеки).",
+  rules_label: "ПАМЯТКА ПАССАЖИРУ", rules_h2: "Правила перевозки вещей при вылете из России", rules_p: "Основные ограничения на вывоз товаров и перевозку вещей в самолёте из российских аэропортов согласно таможенным указам и правилам.",
+  r1_title: "Жидкости в ручной клади", r1_num: "100 мл", r1_p: "Максимальная вместимость одной ёмкости.",
+  r1_li1: "Жидкости, гели и аэрозоли должны быть в ёмкостях вместимостью не более 100 мл (например, шампунь, зубная паста, духи).", r1_li2: "Все ёмкости помещаются в прозрачный закрывающийся пакет.",
+  r1_li3: "Объём пакета — не более 1 литра.", r1_li4: "Один пакет на пассажира.", r1_li5: "Ёмкость больше 100 мл не допускается, даже если она заполнена не полностью (например, бутылка 200 мл с 50 мл жидкости запрещена).",
+  r1_note: "Для необходимых лекарств, специального питания и детского питания предусмотрены исключения (например, детское молоко, инсулин). Уточняй условия у авиакомпании.",
+  r2_title: "Иностранная наличная валюта", r2_num: "10 000 $", r2_p: "Максимальный эквивалент иностранной наличной валюты, разрешённый к вывозу из России одним физическим лицом.",
+  r2_li1: "Сумма рассчитывается по официальному курсу Центрального банка России на дату вывоза (например, если везёшь 9000 €, это около 9800 $).", r2_li2: "Ограничение распространяется и на несовершеннолетних (например, ребёнок тоже может везти не более 10 000 $).", r2_li3: "Вывозить больше установленной суммы запрещено, даже если заполнить декларацию (например, 15 000 $ нельзя вывезти даже с декларацией).",
+  r3_title: "Декларирование наличных", r3_num: "Свыше 10 000 $", r3_p: "При перемещении через таможенную границу ЕАЭС общая сумма наличных рублей и иностранной валюты учитывается для определения необходимости декларации.",
+  r3_li1: "Сумма рассчитывается в долларовом эквиваленте (например, 500 000 ₽ + 6000 € = общая сумма в $).", r3_li2: "При превышении порога наличные деньги подлежат таможенному декларированию (например, если везёшь 12 000 $, нужно заполнить декларацию).", r3_li3: "Декларация не отменяет запрет на вывоз иностранной наличной валюты сверх установленного лимита (например, 15 000 $ нельзя вывезти даже с декларацией).",
+  r4_title: "Российские рубли", r4_num: "Зависит от страны", r4_p: "Общего ограничения на вывоз рублей для всех направлений нет, но для некоторых стран действуют специальные правила.",
+  r4_li1: "При вывозе в страны ЕАЭС, Азербайджан, Таджикистан и Узбекистан действует ограничение свыше 1 миллиона рублей на физическое лицо (например, в Казахстан можно везти до 1 млн ₽).", r4_li2: "Предусмотрены отдельные исключения, в том числе при наличии банковских документов и выполнении условий по пункту пропуска (например, если есть справка из банка о переводе).", r4_li3: "Перед поездкой проверь актуальные требования для страны назначения (например, узнай ограничения на сайте таможни).",
+  r5_title: "Ручная кладь и багаж", r5_num: "По правилам авиакомпании", r5_p: "Единого ограничения по весу для всех авиакомпаний нет.",
+  r5_li1: "Проверь допустимый вес ручной клади (например, обычно 5-10 кг).", r5_li2: "Проверь размеры сумки или чемодана (например, 55x40x20 см).", r5_li3: "Уточни норму зарегистрированного багажа в билете (например, 20-30 кг).", r5_li4: "Правила зависят от авиакомпании и тарифа (например, лоукостеры могут не включать багаж).",
+  r6_title: "Лекарства", r6_num: "По необходимости", r6_p: "Для отдельных препаратов действуют особые требования.",
+  r6_li1: "Для некоторых лекарств могут понадобиться рецепт или медицинские документы (например, для антибиотиков, психотропных средств).", r6_li2: "Для препаратов с контролируемыми веществами предусмотрены специальные правила (например, для кодеинсодержащих лекарств нужен рецепт).", r6_li3: "Проверь правила вывоза конкретного лекарства и требования страны назначения (например, узнай, разрешён ли препарат в стране прибытия).",
+  r7_title: "Культурные ценности", r7_num: "Могут потребоваться разрешения", r7_p: "Для вывоза отдельных предметов необходимы документы, Министерство культуры выдает соответствующий документ.",
+  r7_li1: "Некоторые старинные предметы искусства (например, картины, иконы старше 50 лет).", r7_li2: "Антикварные вещи, имеющие культурное значение (например, старинная мебель, монеты).", r7_li3: "Исторические документы и отдельные предметы коллекций (например, архивные материалы, филателия).",
+  r7_note: "Не каждый старый предмет автоматически считается культурной ценностью. Требования зависят от конкретной вещи (например, для вывоза картины нужно заключение эксперта).",
+  r8_title: "Товары и личные вещи", r8_num: "Зависит от товара", r8_p: "Не все вещи можно свободно вывозить за границу.",
+  r8_li1: "Для некоторых товаров действуют запреты или ограничения (например, оружие, наркотики).", r8_li2: "Для отдельных категорий необходимы разрешительные документы (например, для оружия, редких животных).", r8_li3: "Коммерческие партии могут требовать другого порядка оформления (например, если везёшь 10 одинаковых телефонов, это коммерческая партия).", r8_li4: "Проверь ограничения для конкретного товара перед поездкой (например, узнай, можно ли везти алкоголь, табак).",
+  warning_strong: "Важно!", warning_text: "Таможенные правила России, правила авиационной безопасности и требования страны назначения — это разные нормы. Разрешение на вывоз из России не означает автоматического разрешения на ввоз в другую страну. Вес багажа и некоторые условия перевозки устанавливает авиакомпания. Таможенные указы и правила постоянно обновляются, проверяй актуальную информацию перед поездкой.",
+  sources_h3: "Официальные источники для проверки правил", source_1: "Федеральная таможенная служба", source_2: "Министерство транспорта России", source_3: "Центральный банк России",
+  helper_label: "ИНТЕРАКТИВНАЯ ПОДСКАЗКА", helper_h2: "Какой коридор выбрать?", helper_p: "Ответь на вопросы. Помощник даст предварительную подсказку, но не заменяет решение таможенного инспектора.",
+  q1: "1. Есть ли у тебя денежные средства свыше 10,000$ в эквиваленте?", q2: "2. Есть ли у тебя товары личного пользования стоимость которых превышает 10,000€?", q3: "3. Есть ли у тебя оружие, лечебные средства выданные по рецепту или культурные ценности?",
+  ans_yes: "Да", ans_no: "Нет", ans_unsure: "Не уверен", btn_helper: "Получить подсказку",
+  helper_alert: "Ответь на все три вопроса, чтобы получить подсказку.",
+  helper_red_title: "Обратись в красный коридор или к сотруднику таможни.",
+  helper_red_text: "По твоим ответам есть товары или обстоятельства, которые могут требовать декларирования или дополнительной проверки. Уточни требования до прохождения контроля.",
+  helper_green_title: "Предварительно подходит зелёный коридор.",
+  helper_green_text: "По твоим ответам нет товаров, требующих декларирования. Перед проходом всё равно проверь актуальные ограничения и требования к вывозу.",
+  faq_label: "ЧАСТЫЕ ВОПРОСЫ", faq_h2: "Что ещё важно знать?",
+  faq1_q: "Можно ли пройти через зелёный коридор, если я сомневаюсь?", faq1_a: "Если не уверен, нужно ли декларировать вещь, обратись к сотруднику таможни до прохождения коридора. Не следует выбирать зелёный коридор наугад (например, если не знаешь, нужно ли декларировать антикварную вазу, лучше спросить).",
+  faq2_q: "Нужно ли декларировать обычные личные вещи?", faq2_a: "Обычные вещи для личного пользования обычно не требуют отдельной декларации (например, одежда, телефон, ноутбук). Однако для некоторых категорий товаров действуют специальные ограничения (например, если везёшь 5 одинаковых телефонов, это может быть коммерческая партия).",
+  faq3_q: "Можно ли провезти бутылку воды в ручной клади?", faq3_a: "По общему правилу для жидкостей в ручной клади действуют ёмкости не более 100 мл и общий прозрачный пакет объёмом до 1 литра (например, можно взять 10 флаконов по 100 мл). Исключения предусмотрены для некоторых необходимых лекарств и питания (например, детское молоко, инсулин).",
+  faq4_q: "Можно ли вывезти больше 10 тысяч долларов, если задекларировать деньги?", faq4_a: "Нет. Декларирование не отменяет действующий запрет на вывоз из России наличной иностранной валюты свыше эквивалента 10 тысяч долларов США на человека (например, 15 000 $ нельзя вывезти даже с декларацией).",
+  faq5_q: "Одинаковые ли правила во всех аэропортах?", faq5_a: "Основные федеральные требования действуют по всей России (например, правила декларирования денег одинаковы в Москве и Владивостоке), но нормы багажа устанавливают авиакомпании, а организация контроля и отдельные процедуры могут отличаться (например, в разных аэропортах может быть разное расположение коридоров).",
+  footer_h2: "Система двух коридоров", footer_p1: "Информационный проект о таможенных правилах и перевозке вещей.", footer_p2: "Материалы сайта носят ознакомительный характер. Перед поездкой проверяйте действующие официальные требования.", footer_p3: "© 2026. Информационный проект.",
+  lang_title: "Выберите язык", lang_status: "Оригинальный русский язык"
+ },
+ en: {
+  page_title: "Two-Channel System — Russian Customs Rules",
+  logo_span: "CHANNELS",
+  nav_about: "About System", nav_corridors: "Corridors", nav_process: "Procedure",
+  nav_rules: "Carriage Rules", nav_helper: "Helper", nav_faq: "FAQ",
+  hero_eyebrow: "INFORMATION PROJECT",
+  hero_h1: "Two-Channel Customs Control System",
+  hero_p: "Understanding the difference between Red and Green channels, which goods must be declared, and what rules to know before flying from a Russian airport.",
+  btn_primary: "Learn about corridors", btn_outline: "Carriage rules",
+  about_label: "ABOUT THE SYSTEM", about_h2: "What is the two-channel system?",
+  about_p: "It is a method of organizing customs control that helps separate passengers into those who need to declare goods and those who do not.",
+  notice_strong: "Note:",
+  notice_text: "Red and Green channels relate to customs control. They do not replace flight check-in, passport control, or aviation security screening. Control organization may vary across airports.",
+  corr_label: "TWO OPTIONS", corr_h2: "Red and Green Channels",
+  corr_p: "The choice depends on whether the passenger has goods or money that must be declared.",
+  red_h3: "Red Channel", red_p: "Intended for passengers who need to fill out a customs declaration or report information about transported goods to a customs inspector.",
+  red_li1: "Goods that are subject to mandatory declaration (e.g., cash over $10,000, weapons, cultural valuables).",
+  red_li2: ": Items whose export requires permit documents (e.g., rare plants, animals).",
+  red_li3: ": Cultural values, if documents are required for them (e.g., antiques, icons).",
+  red_li4: ": Cash and monetary instruments in cases provided for by declaration rules (e.g., checks, promissory notes).",
+  red_li5: ": Other goods subject to export restrictions (e.g., strategically important materials).",
+  green_h3: "Green Channel", green_p: "Intended for passengers who have no goods subject to mandatory customs declaration and can confirm this if necessary.",
+  green_li1: "Personal items not requiring declaration (e.g., clothing, toiletries).",
+  green_li2: ": Ordinary items for personal use (e.g., phone, laptop, camera).",
+  green_li3: ": Goods not subject to export restrictions (e.g., souvenirs, books).",
+  green_li4: ": Absence of goods requiring permits (e.g., no weapons, prescription medicines).",
+  corr_notice: "Passing through the Green channel implies a statement by the passenger that they have no goods subject to customs declaration. If you chose the Green channel, do not cross the customs control line — this is the boundary where the inspection zone begins. If in doubt, consult a customs officer before passing control.",
+  proc_label: "PROCEDURE", proc_h2: "How does customs control work?", proc_p: "Key stages useful for passengers to know.",
+  step1_h: "Preparation", step1_p: "Check your luggage, documents, export rules for carried items, and import/export rules for the countries you are visiting (e.g., find out restrictions on alcohol, tobacco, medicines).",
+  step2_h: "Check Goods", step2_p: "Determine if any items require declaration or special permits (e.g., weapons, cultural valuables, large sums of money).",
+  step3_h: "Choose Channel", step3_p: "If declaration is required, go to the Red channel. If nothing to declare, use the Green channel if available.",
+  step4_h: "Control", step4_p: "Present goods and documents to a customs officer if necessary (e.g., declaration, permits, receipts).",
+  rules_label: "PASSENGER MEMO", rules_h2: "Rules for carrying items when departing Russia", rules_p: "Main restrictions on exporting goods and carrying items on planes from Russian airports according to customs decrees and rules.",
+  r1_title: "Liquids in Hand Luggage", r1_num: "100 ml", r1_p: "Maximum capacity of a single container.",
+  r1_li1: "Liquids, gels, and aerosols must be in containers of no more than 100 ml (e.g., shampoo, toothpaste, perfume).", r1_li2: "All containers must be placed in a transparent, resealable bag.",
+  r1_li3: "Bag volume must not exceed 1 liter.", r1_li4: "One bag per passenger.", r1_li5: "Containers larger than 100 ml are not allowed, even if not fully filled (e.g., a 200 ml bottle with 50 ml of liquid is prohibited).",
+  r1_note: "Exceptions are made for essential medicines, special dietary needs, and baby food (e.g., baby milk, insulin). Check conditions with your airline.",
+  r2_title: "Foreign Cash Currency", r2_num: "$10,000", r2_p: "Maximum equivalent of foreign cash currency allowed for export from Russia by one individual.",
+  r2_li1: "The amount is calculated at the official exchange rate of the Central Bank of Russia on the date of export (e.g., if you carry €9,000, this is about $9,800).", r2_li2: "The restriction also applies to minors (e.g., a child can also carry no more than $10,000).", r2_li3: "Exporting more than the established amount is prohibited, even if a declaration is filled out (e.g., $15,000 cannot be exported even with a declaration).",
+  r3_title: "Cash Declaration", r3_num: "Over $10,000", r3_p: "When crossing the EAEU customs border, the total amount of cash in rubles and foreign currency is considered to determine the need for a declaration.",
+  r3_li1: "The amount is calculated in USD equivalent (e.g., 500,000 ₽ + €6,000 = total amount in $).", r3_li2: "If the threshold is exceeded, cash must be declared to customs (e.g., if you carry $12,000, you need to fill out a declaration).", r3_li3: "A declaration does not cancel the ban on exporting foreign cash currency exceeding the established limit (e.g., $15,000 cannot be exported even with a declaration).",
+  r4_title: "Russian Rubles", r4_num: "Depends on country", r4_p: "There is no general restriction on exporting rubles for all destinations, but special rules apply to some countries.",
+  r4_li1: "When exporting to EAEU countries, Azerbaijan, Tajikistan, and Uzbekistan, a restriction of over 1 million rubles per individual applies (e.g., to Kazakhstan you can carry up to 1 million ₽).", r4_li2: "Certain exceptions are provided, including when having bank documents and meeting checkpoint conditions (e.g., if you have a bank certificate for transfer).", r4_li3: "Check current requirements for your destination country before traveling (e.g., find out restrictions on the customs website).",
+  r5_title: "Hand Luggage & Baggage", r5_num: "Per airline rules", r5_p: "There is no single weight limit for all airlines.",
+  r5_li1: "Check the allowable hand luggage weight (e.g., usually 5-10 kg).", r5_li2: "Check the dimensions of your bag or suitcase (e.g., 55x40x20 cm).", r5_li3: "Clarify the checked baggage allowance in your ticket (e.g., 20-30 kg).", r5_li4: "Rules depend on the airline and fare (e.g., low-cost carriers may not include baggage).",
+  r6_title: "Medicines", r6_num: "As necessary", r6_p: "Special requirements apply to certain medications.",
+  r6_li1: "Some medicines may require a prescription or medical documents (e.g., for antibiotics, psychotropic drugs).", r6_li2: "Special rules apply to drugs containing controlled substances (e.g., codeine-containing medicines require a prescription).", r6_li3: "Check the export rules for specific medicines and the requirements of the destination country (e.g., find out if the drug is allowed in the destination country).",
+  r7_title: "Cultural Values", r7_num: "Permits may be required", r7_p: "Documents are necessary for exporting certain items, the Ministry of Culture issues the corresponding document.",
+  r7_li1: "Certain antique art objects (e.g., paintings, icons over 50 years old).", r7_li2: "Antique items of cultural significance (e.g., antique furniture, coins).", r7_li3: "Historical documents and specific collection items (e.g., archival materials, philately).",
+  r7_note: "Not every old item is automatically considered a cultural value. Requirements depend on the specific item (e.g., an expert opinion is needed to export a painting).",
+  r8_title: "Goods & Personal Items", r8_num: "Depends on the item", r8_p: "Not all items can be freely exported abroad.",
+  r8_li1: "Some goods are subject to bans or restrictions (e.g., weapons, drugs).", r8_li2: "Permits are required for certain categories (e.g., for weapons, rare animals).", r8_li3: "Commercial batches may require a different registration procedure (e.g., if you carry 10 identical phones, this is a commercial batch).", r8_li4: "Check restrictions for specific goods before traveling (e.g., find out if you can carry alcohol, tobacco).",
+  warning_strong: "Important!", warning_text: "Russian customs rules, aviation security rules, and destination country requirements are different norms. Permission to export from Russia does not automatically mean permission to import into another country. Baggage weight limits are set by the airline. Customs decrees and rules are constantly updated, check current information before traveling.",
+  sources_h3: "Official sources for checking rules", source_1: "Federal Customs Service", source_2: "Ministry of Transport of Russia", source_3: "Central Bank of Russia",
+  helper_label: "INTERACTIVE HINT", helper_h2: "Which channel to choose?", helper_p: "Answer the questions. The helper gives a preliminary hint but does not replace the customs inspector's decision.",
+  q1: "1. Do you have cash funds exceeding $10,000 in equivalent?", q2: "2. Do you have personal items worth more than €10,000?", q3: "3. Do you have weapons, prescription medicines, or cultural valuables?",
+  ans_yes: "Yes", ans_no: "No", ans_unsure: "Not sure", btn_helper: "Get Hint",
+  helper_alert: "Answer all three questions to get a hint.",
+  helper_red_title: "Go to the Red channel or consult a customs officer.",
+  helper_red_text: "Your answers suggest goods or circumstances that may require declaration or additional checks. Clarify requirements before passing control.",
+  helper_green_title: "The Green channel is likely suitable.",
+  helper_green_text: "Your answers indicate no goods requiring declaration. Still, check current restrictions and export requirements before passing.",
+  faq_label: "FAQ", faq_h2: "What else is important to know?",
+  faq1_q: "Can I go through the Green channel if I am in doubt?", faq1_a: "If you are unsure whether an item needs to be declared, consult a customs officer before passing through the channel. Do not choose the Green channel at random (e.g., if you don't know whether to declare an antique vase, it's better to ask).",
+  faq2_q: "Do ordinary personal items need to be declared?", faq2_a: "Ordinary personal items usually do not require a separate declaration (e.g., clothing, phone, laptop). However, special restrictions apply to certain categories of goods (e.g., if you carry 5 identical phones, this may be a commercial batch).",
+  faq3_q: "Can I carry a bottle of water in my hand luggage?", faq3_a: "As a general rule, liquids in hand luggage must be in containers of no more than 100 ml and placed in a single transparent bag of up to 1 liter (e.g., you can take 10 bottles of 100 ml each). Exceptions apply to essential medicines and baby food (e.g., baby milk, insulin).",
+  faq4_q: "Can I export more than $10,000 if I declare the money?", faq4_a: "No. Declaration does not cancel the current ban on exporting foreign cash currency from Russia exceeding the equivalent of 10,000 USD per person (e.g., $15,000 cannot be exported even with a declaration).",
+  faq5_q: "Are the rules the same in all airports?", faq5_a: "Basic federal requirements apply throughout Russia (e.g., cash declaration rules are the same in Moscow and Vladivostok), but baggage allowances are set by airlines, and control organization and specific procedures may vary (e.g., different airports may have different channel layouts).",
+  footer_h2: "Two-Channel System", footer_p1: "Information project about customs rules and carriage of items.", footer_p2: "Site materials are for informational purposes only. Check current official requirements before traveling.", footer_p3: "© 2026. Information Project.",
+  lang_title: "Select Language", lang_status: "Original Russian language"
+ },
+ de: {
+  page_title: "Zwei-Korridor-System — Russische Zollvorschriften",
+  logo_span: "KORRIDORE",
+  nav_about: "Über das System", nav_corridors: "Korridore", nav_process: "Ablauf",
+  nav_rules: "Beförderungsregeln", nav_helper: "Hilfe", nav_faq: "Fragen",
+  hero_eyebrow: "INFORMATIONSPROJEKT",
+  hero_h1: "Zwei-Korridor-System am Zoll",
+  hero_p: "Wir klären die Unterschiede zwischen dem roten und grünen Korridor, welche Waren deklariert werden müssen und welche Regeln vor dem Abflug aus Russland wichtig sind.",
+  btn_primary: "Mehr über Korridore", btn_outline: "Beförderungsregeln",
+  about_label: "ÜBER DAS SYSTEM", about_h2: "Was ist das Zwei-Korridor-System?",
+  about_p: "Es ist eine Methode der Zollkontrolle, die Passagiere in diejenigen unterteilt, die Waren anmelden müssen, und diejenigen, die dies nicht tun.",
+  notice_strong: "Achtung:",
+  notice_text: "Rote und grüne Korridore beziehen sich auf die Zollkontrolle. Sie ersetzen nicht den Check-in, die Passkontrolle oder die Sicherheitskontrolle. Die Organisation kann an verschiedenen Flughäfen unterschiedlich sein.",
+  corr_label: "ZWEI OPTIONEN", corr_h2: "Roter und grüner Korridor",
+  corr_p: "Die Wahl hängt davon ab, ob der Passagier Waren oder Geld hat, die deklariert werden müssen.",
+  red_h3: "Roter Korridor", red_p: "Für Passagiere, die eine Zollerklärung ausfüllen oder dem Zollbeamten Informationen über transportierte Waren mitteilen müssen.",
+  red_li1: "Waren, die angemeldet werden müssen (z.B. Bargeld über 10.000 $, Waffen, Kulturgüter).",
+  red_li2: ": Gegenstände, deren Ausfuhr Genehmigungen erfordert (z.B. seltene Pflanzen, Tiere).",
+  red_li3: ": Kulturgüter, für die Dokumente benötigt werden (z.B. Antiquitäten, Ikonen).",
+  red_li4: ": Bargeld und Zahlungsmittel in den durch die Anmelderegeln vorgesehenen Fällen (z.B. Schecks, Wechsel).",
+  red_li5: ": Andere Waren, die Ausfuhrbeschränkungen unterliegen (z.B. strategisch wichtige Materialien).",
+  green_h3: "Grüner Korridor", green_p: "Für Passagiere, die keine zollpflichtigen Waren haben und dies bei Bedarf bestätigen können.",
+  green_li1: "Persönliche Gegenstände, die keine Anmeldung erfordern (z.B. Kleidung, Toilettenartikel).",
+  green_li2: ": Gewöhnliche Gegenstände für den persönlichen Gebrauch (z.B. Telefon, Laptop, Kamera).",
+  green_li3: ": Waren, die keinen Ausfuhrbeschränkungen unterliegen (z.B. Souvenirs, Bücher).",
+  green_li4: ": Fehlen von Waren, für die Genehmigungen benötigt werden (z.B. keine Waffen, verschreibungspflichtige Medikamente).",
+  corr_notice: "Das Durchqueren des grünen Korridors bedeutet die Erklärung des Passagiers, dass er keine zollpflichtigen Waren hat. Wenn Sie den grünen Korridor gewählt haben, überschreiten Sie nicht die Zollkontrolllinie — dies ist die Grenze, hinter der der Kontrollbereich beginnt. Im Zweifel wenden Sie sich vor der Kontrolle an einen Zollbeamten.",
+  proc_label: "ABLAUF", proc_h2: "Wie läuft die Zollkontrolle ab?", proc_p: "Wichtige Schritte, die für Passagiere nützlich sind.",
+  step1_h: "Vorbereitung", step1_p: "Prüfen Sie Gepäck, Dokumente, Ausfuhrbestimmungen und Einfuhr-/Ausfuhrregeln der Länder, die Sie besuchen möchten (z.B. erkundigen Sie sich nach Beschränkungen für Alkohol, Tabak, Medikamente).",
+  step2_h: "Warenprüfung", step2_p: "Stellen Sie fest, ob Artikel deklariert oder genehmigt werden müssen (z.B. Waffen, Kulturgüter, große Geldbeträge).",
+  step3_h: "Korridorwahl", step3_p: "Wenn eine Anmeldung erforderlich ist, gehen Sie zum roten Korridor. Wenn nichts anzumelden ist, nutzen Sie den grünen Korridor.",
+  step4_h: "Kontrolle", step4_p: "Legen Sie Waren und Dokumente bei Bedarf einem Zollbeamten vor (z.B. Erklärung, Genehmigungen, Quittungen).",
+  rules_label: "MERKBLATT FÜR PASSAGIERE", rules_h2: "Regeln für die Mitnahme von Gegenständen bei Ausreise aus Russland", rules_p: "Wichtige Einschränkungen für die Ausfuhr von Waren und die Mitnahme im Flugzeug gemäß Zollverordnungen und Regeln.",
+  r1_title: "Flüssigkeiten im Handgepäck", r1_num: "100 ml", r1_p: "Maximale Fassungsvermögen eines einzelnen Behälters.",
+  r1_li1: "Flüssigkeiten, Gele und Aerosole müssen in Behältern mit maximal 100 ml sein (z.B. Shampoo, Zahnpasta, Parfüm).", r1_li2: "Alle Behälter müssen in einen durchsichtigen, verschließbaren Beutel gelegt werden.",
+  r1_li3: "Das Volumen des Beutels darf 1 Liter nicht überschreiten.", r1_li4: "Ein Beutel pro Passagier.", r1_li5: "Behälter über 100 ml sind nicht erlaubt, auch wenn sie nicht vollständig gefüllt sind (z.B. eine 200-ml-Flasche mit 50 ml Flüssigkeit ist verboten).",
+  r1_note: "Ausnahmen gelten für notwendige Medikamente, Spezialnahrung und Babynahrung (z.B. Babymilch, Insulin). Erkundigen Sie sich bei der Fluggesellschaft.",
+  r2_title: "Ausländische Bargeldwährung", r2_num: "10.000 $", r2_p: "Maximaler Gegenwert an ausländischem Bargeld, der von einer Einzelperson aus Russland ausgeführt werden darf.",
+  r2_li1: "Der Betrag wird zum offiziellen Wechselkurs der Zentralbank Russlands am Tag der Ausfuhr berechnet (z.B. wenn Sie 9.000 € mitführen, sind das etwa 9.800 $).", r2_li2: "Die Beschränkung gilt auch für Minderjährige (z.B. ein Kind darf auch nicht mehr als 10.000 $ mitführen).", r2_li3: "Die Ausfuhr von mehr als dem festgelegten Betrag ist verboten, auch wenn eine Erklärung ausgefüllt wird (z.B. 15.000 $ dürfen auch mit Erklärung nicht ausgeführt werden).",
+  r3_title: "Bargeldanmeldung", r3_num: "Über 10.000 $", r3_p: "Bei der Überquerung der EAWU-Zollgrenze wird der Gesamtbetrag an Rubel- und Fremdwährungsbargeld berücksichtigt, um die Notwendigkeit einer Anmeldung zu bestimmen.",
+  r3_li1: "Der Betrag wird in USD-Gegenwert berechnet (z.B. 500.000 ₽ + 6.000 € = Gesamtbetrag in $).", r3_li2: "Bei Überschreitung des Schwellenwerts muss Bargeld beim Zoll angemeldet werden (z.B. wenn Sie 12.000 $ mitführen, müssen Sie eine Erklärung ausfüllen).", r3_li3: "Die Anmeldung hebt das Verbot der Ausfuhr von ausländischem Bargeld über das festgelegte Limit nicht auf (z.B. 15.000 $ dürfen auch mit Erklärung nicht ausgeführt werden).",
+  r4_title: "Russische Rubel", r4_num: "Abhängig vom Land", r4_p: "Es gibt keine allgemeine Beschränkung für die Ausfuhr von Rubeln für alle Ziele, aber für einige Länder gelten spezielle Regeln.",
+  r4_li1: "Bei der Ausfuhr in EAWU-Länder, Aserbaidschan, Tadschikistan und Usbekistan gilt eine Beschränkung von über 1 Million Rubel pro Person (z.B. nach Kasachstan dürfen bis zu 1 Mio. ₽ mitgeführt werden).", r4_li2: "Es gibt bestimmte Ausnahmen, z.B. bei Vorliegen von Bankdokumenten und Erfüllung der Bedingungen am Übergangspunkt (z.B. wenn Sie eine Bankbescheinigung für die Überweisung haben).", r4_li3: "Prüfen Sie vor der Reise die aktuellen Anforderungen für das Zielland (z.B. erkundigen Sie sich nach Beschränkungen auf der Zollwebsite).",
+  r5_title: "Handgepäck & Gepäck", r5_num: "Nach Airline-Regeln", r5_p: "Es gibt keine einheitliche Gewichtsgrenze für alle Fluggesellschaften.",
+  r5_li1: "Prüfen Sie das zulässige Handgepäckgewicht (z.B. normalerweise 5-10 kg).", r5_li2: "Prüfen Sie die Abmessungen Ihrer Tasche oder Ihres Koffers (z.B. 55x40x20 cm).", r5_li3: "Klären Sie die Freigepäckmenge in Ihrem Ticket (z.B. 20-30 kg).", r5_li4: "Die Regeln hängen von der Fluggesellschaft und dem Tarif ab (z.B. Billigfluggesellschaften können kein Gepäck einschließen).",
+  r6_title: "Medikamente", r6_num: "Nach Bedarf", r6_p: "Für bestimmte Medikamente gelten besondere Anforderungen.",
+  r6_li1: "Für einige Medikamente können ein Rezept oder medizinische Dokumente erforderlich sein (z.B. für Antibiotika, psychotrope Medikamente).", r6_li2: "Für Arzneimittel mit kontrollierten Substanzen gelten besondere Regeln (z.B. für kodeinhaltige Medikamente ist ein Rezept erforderlich).", r6_li3: "Prüfen Sie die Ausfuhrregeln für das spezifische Medikament und die Anforderungen des Ziellandes (z.B. erkundigen Sie sich, ob das Medikament im Zielland erlaubt ist).",
+  r7_title: "Kulturgüter", r7_num: "Genehmigungen können erforderlich sein", r7_p: "Für die Ausfuhr bestimmter Gegenstände sind Dokumente erforderlich, das Kulturministerium stellt das entsprechende Dokument aus.",
+  r7_li1: "Bestimmte antike Kunstgegenstände (z.B. Gemälde, Ikonen über 50 Jahre alt).", r7_li2: "Antike Gegenstände von kultureller Bedeutung (z.B. antike Möbel, Münzen).", r7_li3: "Historische Dokumente und bestimmte Sammlungsgegenstände (z.B. Archivmaterialien, Philatelie).",
+  r7_note: "Nicht jeder alte Gegenstand wird automatisch als Kulturgut angesehen. Die Anforderungen hängen vom jeweiligen Gegenstand ab (z.B. für die Ausfuhr eines Gemäldes ist ein Gutachten erforderlich).",
+  r8_title: "Waren & persönliche Gegenstände", r8_num: "Abhängig von der Ware", r8_p: "Nicht alle Gegenstände können frei ins Ausland ausgeführt werden.",
+  r8_li1: "Für einige Waren gelten Verbote oder Beschränkungen (z.B. Waffen, Drogen).", r8_li2: "Für bestimmte Kategorien sind Genehmigungen erforderlich (z.B. für Waffen, seltene Tiere).", r8_li3: "Kommerzielle Partien können ein anderes Anmeldeverfahren erfordern (z.B. wenn Sie 10 identische Telefone mitführen, ist dies eine kommerzielle Partie).", r8_li4: "Prüfen Sie vor der Reise die Beschränkungen für die spezifische Ware (z.B. erkundigen Sie sich, ob Sie Alkohol, Tabak mitführen dürfen).",
+  warning_strong: "Wichtig!", warning_text: "Russische Zollvorschriften, Luftsicherheitsregeln und Anforderungen des Ziellandes sind unterschiedliche Normen. Die Ausfuhrgenehmigung aus Russland bedeutet nicht automatisch die Einfuhrgenehmigung in ein anderes Land. Das Gepäckgewicht wird von der Fluggesellschaft festgelegt. Zollverordnungen und Regeln werden ständig aktualisiert, prüfen Sie aktuelle Informationen vor der Reise.",
+  sources_h3: "Offizielle Quellen zur Überprüfung der Regeln", source_1: "Föderaler Zolldienst", source_2: "Verkehrsministerium Russlands", source_3: "Zentralbank Russlands",
+  helper_label: "INTERAKTIVER HINWEIS", helper_h2: "Welchen Korridor wählen?", helper_p: "Beantworten Sie die Fragen. Der Helfer gibt einen vorläufigen Hinweis, ersetzt aber nicht die Entscheidung des Zollbeamten.",
+  q1: "1. Haben Sie Bargeldmittel über 10.000 $ im Gegenwert?", q2: "2. Haben Sie persönliche Gegenstände im Wert von über 10.000 €?", q3: "3. Haben Sie Waffen, verschreibungspflichtige Medikamente oder Kulturgüter?",
+  ans_yes: "Ja", ans_no: "Nein", ans_unsure: "Nicht sicher", btn_helper: "Hinweis erhalten",
+  helper_alert: "Beantworten Sie alle drei Fragen, um einen Hinweis zu erhalten.",
+  helper_red_title: "Gehen Sie zum roten Korridor oder sprechen Sie mit einem Zollbeamten.",
+  helper_red_text: "Ihre Antworten deuten auf Waren oder Umstände hin, die eine Anmeldung oder zusätzliche Prüfung erfordern könnten.",
+  helper_green_title: "Der grüne Korridor ist wahrscheinlich geeignet.",
+  helper_green_text: "Ihre Antworten deuten darauf hin, dass keine anmeldungspflichtigen Waren vorhanden sind. Prüfen Sie dennoch aktuelle Einschränkungen.",
+  faq_label: "HÄUFIGE FRAGEN", faq_h2: "Was ist noch wichtig zu wissen?",
+  faq1_q: "Kann ich den grünen Korridor benutzen, wenn ich unsicher bin?", faq1_a: "Wenn Sie unsicher sind, ob ein Gegenstand angemeldet werden muss, wenden Sie sich vor dem Durchgang an einen Zollbeamten. Wählen Sie den grünen Korridor nicht nach dem Zufallsprinzip (z.B. wenn Sie nicht wissen, ob Sie eine antike Vase anmelden müssen, fragen Sie besser nach).",
+  faq2_q: "Müssen gewöhnliche persönliche Gegenstände angemeldet werden?", faq2_a: "Gewöhnliche persönliche Gegenstände erfordern normalerweise keine separate Anmeldung (z.B. Kleidung, Telefon, Laptop). Für bestimmte Warenkategorien gelten jedoch besondere Beschränkungen (z.B. wenn Sie 5 identische Telefone mitführen, kann dies eine kommerzielle Partie sein).",
+  faq3_q: "Kann ich eine Flasche Wasser im Handgepäck mitführen?", faq3_a: "In der Regel müssen Flüssigkeiten im Handgepäck in Behältern von maximal 100 ml sein und in einem einzigen durchsichtigen Beutel von bis zu 1 Liter verpackt werden (z.B. Sie können 10 Flaschen à 100 ml mitnehmen). Ausnahmen gelten für notwendige Medikamente und Babynahrung (z.B. Babymilch, Insulin).",
+  faq4_q: "Kann ich mehr als 10.000 $ ausführen, wenn ich das Geld anmelde?", faq4_a: "Nein. Die Anmeldung hebt das bestehende Verbot der Ausfuhr von ausländischem Bargeld aus Russland im Gegenwert von mehr als 10.000 USD pro Person nicht auf (z.B. 15.000 $ dürfen auch mit Erklärung nicht ausgeführt werden).",
+  faq5_q: "Gelten an allen Flughäfen die gleichen Regeln?", faq5_a: "Grundlegende föderale Anforderungen gelten in ganz Russland (z.B. Bargeldanmelderegeln sind in Moskau und Wladiwostok gleich), aber die Gepäckregeln werden von den Fluggesellschaften festgelegt, und die Organisation der Kontrolle kann variieren (z.B. verschiedene Flughäfen können unterschiedliche Korridorlayouts haben).",
+  footer_h2: "Zwei-Korridor-System", footer_p1: "Informationsprojekt über Zollvorschriften und Beförderung von Gegenständen.", footer_p2: "Materialien dienen nur zu Informationszwecken. Prüfen Sie vor der Reise die aktuellen offiziellen Anforderungen.", footer_p3: "© 2026. Informationsprojekt.",
+  lang_title: "Sprache wählen", lang_status: "Originalsprache Russisch"
+ },
+ fr: {
+  page_title: "Système des deux couloirs — Règles douanières russes",
+  logo_span: "COULOIRS",
+  nav_about: "À propos", nav_corridors: "Couloirs", nav_process: "Procédure",
+  nav_rules: "Règles de transport", nav_helper: "Aide", nav_faq: "Questions",
+  hero_eyebrow: "PROJET D'INFORMATION",
+  hero_h1: "Système des deux couloirs à la douane",
+  hero_p: "Comprendre la différence entre les couloirs rouge et vert, quels biens déclarer et quelles règles connaître avant de quitter un aéroport russe.",
+  btn_primary: "En savoir plus sur les couloirs", btn_outline: "Règles de transport",
+  about_label: "À PROPOS DU SYSTÈME", about_h2: "Qu'est-ce que le système des deux couloirs ?",
+  about_p: "C'est une méthode d'organisation du contrôle douanier qui aide à séparer les passagers devant déclarer des marchandises de ceux qui n'en ont pas.",
+  notice_strong: "Attention :",
+  notice_text: "Les couloirs rouge et vert relèvent du contrôle douanier. Ils ne remplacent pas l'enregistrement, le contrôle des passeports ou la sécurité aérienne. L'organisation peut varier selon les aéroports.",
+  corr_label: "DEUX OPTIONS", corr_h2: "Couloirs rouge et vert",
+  corr_p: "Le choix dépend de si le passager a des biens ou de l'argent à déclarer.",
+  red_h3: "Couloir Rouge", red_p: "Destiné aux passagers qui doivent remplir une déclaration en douane ou informer l'inspecteur des marchandises transportées.",
+  red_li1: "Marchandises devant être déclarées (par exemple, espèces de plus de 10 000 $, armes, biens culturels).",
+  red_li2: ": Objets dont l'exportation nécessite des permis (par exemple, plantes rares, animaux).",
+  red_li3: ": Biens culturels nécessitant une documentation (par exemple, antiquités, icônes).",
+  red_li4: ": Espèces et instruments monétaires dans les cas prévus par les règles de déclaration (par exemple, chèques, billets à ordre).",
+  red_li5: ": Autres marchandises soumises à des restrictions d'exportation (par exemple, matériaux stratégiquement importants).",
+  green_h3: "Couloir Vert", green_p: "Destiné aux passagers qui n'ont pas de marchandises soumises à déclaration obligatoire et peuvent le confirmer si nécessaire.",
+  green_li1: "Effets personnels ne nécessitant pas de déclaration (par exemple, vêtements, articles de toilette).",
+  green_li2: ": Objets ordinaires pour usage personnel (par exemple, téléphone, ordinateur portable, appareil photo).",
+  green_li3: ": Marchandises non soumises à des restrictions d'exportation (par exemple, souvenirs, livres).",
+  green_li4: ": Absence de marchandises nécessitant des permis (par exemple, pas d'armes, médicaments sur ordonnance).",
+  corr_notice: "Passer par le couloir vert signifie que le passager déclare ne pas avoir de marchandises à déclarer. Si vous avez choisi le couloir vert, ne franchissez pas la ligne de contrôle douanier — c'est la limite où commence la zone de contrôle. En cas de doute, consultez un agent des douanes avant le contrôle.",
+  proc_label: "PROCÉDURE", proc_h2: "Comment se déroule le contrôle douanier ?", proc_p: "Étapes clés utiles aux passagers.",
+  step1_h: "Préparation", step1_p: "Vérifiez vos bagages, documents, règles d'exportation et règles d'importation/exportation des pays que vous allez visiter (par exemple, renseignez-vous sur les restrictions concernant l'alcool, le tabac, les médicaments).",
+  step2_h: "Vérification", step2_p: "Déterminez si des articles nécessitent une déclaration ou des permis (par exemple, armes, biens culturels, grosses sommes d'argent).",
+  step3_h: "Choix du couloir", step3_p: "Si une déclaration est requise, allez au couloir rouge. Sinon, utilisez le couloir vert.",
+  step4_h: "Contrôle", step4_p: "Présentez les marchandises et documents à un agent des douanes si nécessaire (par exemple, déclaration, permis, reçus).",
+  rules_label: "MÉMO PASSAGER", rules_h2: "Règles de transport lors du départ de Russie", rules_p: "Principales restrictions sur l'exportation de biens et le transport en avion depuis les aéroports russes selon les décrets douaniers et règles.",
+  r1_title: "Liquides en cabine", r1_num: "100 ml", r1_p: "Capacité maximale d'un seul contenant.",
+  r1_li1: "Les liquides, gels et aérosols doivent être dans des contenants de 100 ml maximum (par exemple, shampooing, dentifrice, parfum).", r1_li2: "Tous les contenants doivent être placés dans un sac transparent refermable.",
+  r1_li3: "Le volume du sac ne doit pas dépasser 1 litre.", r1_li4: "Un sac par passager.", r1_li5: "Les contenants de plus de 100 ml ne sont pas autorisés, même s'ils ne sont pas pleins (par exemple, une bouteille de 200 ml avec 50 ml de liquide est interdite).",
+  r1_note: "Des exceptions sont prévues pour les médicaments essentiels, les régimes spéciaux et les aliments pour bébés (par exemple, lait pour bébé, insuline). Vérifiez les conditions auprès de la compagnie aérienne.",
+  r2_title: "Devises étrangères en espèces", r2_num: "10 000 $", r2_p: "Équivalent maximal de devises étrangères en espèces autorisé à l'exportation depuis la Russie par une personne physique.",
+  r2_li1: "Le montant est calculé au taux de change officiel de la Banque centrale de Russie à la date de l'exportation (par exemple, si vous transportez 9 000 €, cela représente environ 9 800 $).", r2_li2: "La restriction s'applique également aux mineurs (par exemple, un enfant ne peut pas transporter plus de 10 000 $).", r2_li3: "L'exportation d'un montant supérieur est interdite, même si une déclaration est remplie (par exemple, 15 000 $ ne peuvent pas être exportés même avec une déclaration).",
+  r3_title: "Déclaration d'espèces", r3_num: "Plus de 10 000 $", r3_p: "Lors du franchissement de la frontière douanière de l'UEE, le montant total des espèces en roubles et en devises est pris en compte pour déterminer la nécessité d'une déclaration.",
+  r3_li1: "Le montant est calculé en équivalent USD (par exemple, 500 000 ₽ + 6 000 € = montant total en $).", r3_li2: "Si le seuil est dépassé, les espèces doivent être déclarées en douane (par exemple, si vous transportez 12 000 $, vous devez remplir une déclaration).", r3_li3: "La déclaration n'annule pas l'interdiction d'exporter des devises étrangères en espèces au-delà de la limite établie (par exemple, 15 000 $ ne peuvent pas être exportés même avec une déclaration).",
+  r4_title: "Roubles russes", r4_num: "Dépend du pays", r4_p: "Il n'y a pas de restriction générale sur l'exportation de roubles pour toutes les destinations, mais des règles spéciales s'appliquent à certains pays.",
+  r4_li1: "Lors de l'exportation vers les pays de l'UEE, l'Azerbaïdjan, le Tadjikistan et l'Ouzbékistan, une restriction de plus de 1 million de roubles par personne s'applique (par exemple, au Kazakhstan, vous pouvez transporter jusqu'à 1 million de ₽).", r4_li2: "Certaines exceptions sont prévues, notamment en présence de documents bancaires et au respect des conditions au point de passage (par exemple, si vous avez un certificat bancaire pour le transfert).", r4_li3: "Vérifiez les exigences actuelles pour le pays de destination avant de voyager (par exemple, renseignez-vous sur les restrictions sur le site web des douanes).",
+  r5_title: "Bagages à main & soute", r5_num: "Selon la compagnie", r5_p: "Il n'y a pas de limite de poids unique pour toutes les compagnies aériennes.",
+  r5_li1: "Vérifiez le poids autorisé pour les bagages à main (par exemple, généralement 5-10 kg).", r5_li2: "Vérifiez les dimensions de votre sac ou valise (par exemple, 55x40x20 cm).", r5_li3: "Clarifiez la franchise de bagages enregistrés dans votre billet (par exemple, 20-30 kg).", r5_li4: "Les règles dépendent de la compagnie aérienne et du tarif (par exemple, les compagnies low-cost peuvent ne pas inclure de bagages).",
+  r6_title: "Médicaments", r6_num: "Selon les besoins", r6_p: "Des exigences particulières s'appliquent à certains médicaments.",
+  r6_li1: "Certains médicaments peuvent nécessiter une ordonnance ou des documents médicaux (par exemple, pour les antibiotiques, les médicaments psychotropes).", r6_li2: "Des règles spéciales s'appliquent aux médicaments contenant des substances contrôlées (par exemple, les médicaments contenant de la codéine nécessitent une ordonnance).", r6_li3: "Vérifiez les règles d'exportation pour le médicament spécifique et les exigences du pays de destination (par exemple, renseignez-vous si le médicament est autorisé dans le pays de destination).",
+  r7_title: "Biens culturels", r7_num: "Permis peuvent être requis", r7_p: "Des documents sont nécessaires pour l'exportation de certains objets, le Ministère de la Culture délivre le document correspondant.",
+  r7_li1: "Certains objets d'art anciens (par exemple, peintures, icônes de plus de 50 ans).", r7_li2: "Objets antiques ayant une valeur culturelle (par exemple, meubles anciens, pièces de monnaie).", r7_li3: "Documents historiques et objets de collection spécifiques (par exemple, matériaux d'archives, philatélie).",
+  r7_note: "Tous les objets anciens ne sont pas automatiquement considérés comme des biens culturels. Les exigences dépendent de l'objet spécifique (par exemple, un avis d'expert est nécessaire pour exporter une peinture).",
+  r8_title: "Marchandises & effets personnels", r8_num: "Dépend de l'article", r8_p: "Tous les objets ne peuvent pas être librement exportés à l'étranger.",
+  r8_li1: "Certaines marchandises sont soumises à des interdictions ou restrictions (par exemple, armes, drogues).", r8_li2: "Des permis sont requis pour certaines catégories (par exemple, pour les armes, les animaux rares).", r8_li3: "Les lots commerciaux peuvent nécessiter une procédure d'enregistrement différente (par exemple, si vous transportez 10 téléphones identiques, c'est un lot commercial).", r8_li4: "Vérifiez les restrictions pour les marchandises spécifiques avant de voyager (par exemple, renseignez-vous si vous pouvez transporter de l'alcool, du tabac).",
+  warning_strong: "Important !", warning_text: "Les règles douanières russes, la sécurité aérienne et les exigences du pays de destination sont différentes. L'autorisation d'exportation depuis la Russie n'implique pas automatiquement l'autorisation d'importation ailleurs. Le poids des bagages est fixé par la compagnie aérienne. Les décrets douaniers et règles sont constamment mis à jour, vérifiez les informations actuelles avant de voyager.",
+  sources_h3: "Sources officielles pour vérifier les règles", source_1: "Service fédéral des douanes", source_2: "Ministère des transports de Russie", source_3: "Banque centrale de Russie",
+  helper_label: "AIDE INTERACTIVE", helper_h2: "Quel couloir choisir ?", helper_p: "Répondez aux questions. L'aide donne une indication préliminaire mais ne remplace pas la décision de l'inspecteur.",
+  q1: "1. Avez-vous des espèces de plus de 10 000 $ en équivalent ?", q2: "2. Avez-vous des effets personnels d'une valeur supérieure à 10 000 € ?", q3: "3. Avez-vous des armes, des médicaments sur ordonnance ou des biens culturels ?",
+  ans_yes: "Oui", ans_no: "Non", ans_unsure: "Pas sûr", btn_helper: "Obtenir une indication",
+  helper_alert: "Répondez aux trois questions pour obtenir une indication.",
+  helper_red_title: "Allez au couloir rouge ou consultez un agent.",
+  helper_red_text: "Vos réponses suggèrent des biens ou circonstances pouvant nécessiter une déclaration ou une vérification supplémentaire.",
+  helper_green_title: "Le couloir vert est probablement adapté.",
+  helper_green_text: "Vos réponses indiquent qu'aucun bien ne nécessite de déclaration. Vérifiez tout de même les restrictions actuelles.",
+  faq_label: "QUESTIONS FRÉQUENTES", faq_h2: "Que faut-il savoir d'autre ?",
+  faq1_q: "Puis-je passer par le couloir vert si j'ai un doute ?", faq1_a: "Si vous n'êtes pas sûr qu'un objet doive être déclaré, consultez un agent des douanes avant de passer. Ne choisissez pas le couloir vert au hasard (par exemple, si vous ne savez pas si vous devez déclarer un vase antique, il vaut mieux demander).",
+  faq2_q: "Les effets personnels ordinaires doivent-ils être déclarés ?", faq2_a: "Les effets personnels ordinaires ne nécessitent généralement pas de déclaration séparée (par exemple, vêtements, téléphone, ordinateur portable). Cependant, des restrictions spéciales s'appliquent à certaines catégories de marchandises (par exemple, si vous transportez 5 téléphones identiques, cela peut être un lot commercial).",
+  faq3_q: "Puis-je emporter une bouteille d'eau dans mon bagage à main ?", faq3_a: "En règle générale, les liquides en cabine doivent être dans des contenants de 100 ml maximum et placés dans un seul sac transparent de 1 litre maximum (par exemple, vous pouvez prendre 10 flacons de 100 ml chacun). Des exceptions s'appliquent aux médicaments essentiels et aux aliments pour bébés (par exemple, lait pour bébé, insuline).",
+  faq4_q: "Puis-je exporter plus de 10 000 $ si je déclare l'argent ?", faq4_a: "Non. La déclaration n'annule pas l'interdiction actuelle d'exporter des devises étrangères en espèces de Russie dépassant l'équivalent de 10 000 USD par personne (par exemple, 15 000 $ ne peuvent pas être exportés même avec une déclaration).",
+  faq5_q: "Les règles sont-elles les mêmes dans tous les aéroports ?", faq5_a: "Les exigences fédérales de base s'appliquent dans toute la Russie (par exemple, les règles de déclaration d'espèces sont les mêmes à Moscou et à Vladivostok), mais les franchises de bagages sont fixées par les compagnies aériennes et l'organisation du contrôle peut varier (par exemple, différents aéroports peuvent avoir des dispositions de couloirs différentes).",
+  footer_h2: "Système des deux couloirs", footer_p1: "Projet d'information sur les règles douanières et le transport de biens.", footer_p2: "Les matériaux sont à titre informatif uniquement. Vérifiez les exigences officielles avant de voyager.", footer_p3: "© 2026. Projet d'information.",
+  lang_title: "Choisir la langue", lang_status: "Langue russe originale"
+ },
+ es: {
+  page_title: "Sistema de dos pasillos — Normas aduaneras rusas",
+  logo_span: "PASILLOS",
+  nav_about: "Sobre el sistema", nav_corridors: "Pasillos", nav_process: "Procedimiento",
+  nav_rules: "Reglas de transporte", nav_helper: "Ayuda", nav_faq: "Preguntas",
+  hero_eyebrow: "PROYECTO INFORMATIVO",
+  hero_h1: "Sistema de dos pasillos en la aduana",
+  hero_p: "Entendemos las diferencias entre los pasillos rojo y verde, qué bienes declarar y qué reglas saber antes de volar desde un aeropuerto ruso.",
+  btn_primary: "Saber más sobre pasillos", btn_outline: "Reglas de transporte",
+  about_label: "SOBRE EL SISTEMA", about_h2: "¿Qué es el sistema de dos pasillos?",
+  about_p: "Es un método de organización del control aduanero que ayuda a separar a los pasajeros que deben declarar mercancías de los que no.",
+  notice_strong: "Atención:",
+  notice_text: "Los pasillos rojo y verde pertenecen al control aduanero. No sustituyen al check-in, control de pasaportes o seguridad aérea. La organización puede variar según el aeropuerto.",
+  corr_label: "DOS OPCIONES", corr_h2: "Pasillos rojo y verde",
+  corr_p: "La elección depende de si el pasajero tiene bienes o dinero que deban declararse.",
+  red_h3: "Pasillo Rojo", red_p: "Para pasajeros que deben llenar una declaración de aduana o informar al inspector sobre las mercancías transportadas.",
+  red_li1: "Mercancías que deben declararse (por ejemplo, efectivo de más de 10 000 $, armas, bienes culturales).",
+  red_li2: ": Objetos cuya exportación requiere permisos (por ejemplo, plantas raras, animales).",
+  red_li3: ": Bienes culturales que requieren documentación (por ejemplo, antigüedades, iconos).",
+  red_li4: ": Efectivo e instrumentos monetarios en los casos previstos por las normas de declaración (por ejemplo, cheques, pagarés).",
+  red_li5: ": Otras mercancías sujetas a restricciones de exportación (por ejemplo, materiales estratégicamente importantes).",
+  green_h3: "Pasillo Verde", green_p: "Para pasajeros que no tienen mercancías sujetas a declaración obligatoria y pueden confirmarlo si es necesario.",
+  green_li1: "Efectos personales que no requieren declaración (por ejemplo, ropa, artículos de aseo).",
+  green_li2: ": Objetos ordinarios para uso personal (por ejemplo, teléfono, portátil, cámara).",
+  green_li3: ": Mercancías no sujetas a restricciones de exportación (por ejemplo, recuerdos, libros).",
+  green_li4: ": Ausencia de mercancías que requieran permisos (por ejemplo, no armas, medicamentos con receta).",
+  corr_notice: "Pasar por el pasillo verde implica la declaración del pasajero de no tener mercancías sujetas a declaración. Si eligió el pasillo verde, no cruce la línea de control aduanero — este es el límite donde comienza la zona de inspección. Si duda, consulte a un agente de aduanas antes del control.",
+  proc_label: "PROCEDIMIENTO", proc_h2: "¿Cómo funciona el control aduanero?", proc_p: "Etapas clave útiles para los pasajeros.",
+  step1_h: "Preparación", step1_p: "Revise su equipaje, documentos, normas de exportación y normas de importación/exportación de los países que va a visitar (por ejemplo, infórmese sobre las restricciones de alcohol, tabaco, medicamentos).",
+  step2_h: "Revisión", step2_p: "Determine si algún artículo requiere declaración o permisos (por ejemplo, armas, bienes culturales, grandes sumas de dinero).",
+  step3_h: "Elección", step3_p: "Si se requiere declaración, vaya al pasillo rojo. Si no, use el pasillo verde.",
+  step4_h: "Control", step4_p: "Presente mercancías y documentos a un agente de aduanas si es necesario (por ejemplo, declaración, permisos, recibos).",
+  rules_label: "MEMORÁNDUM PARA PASAJEROS", rules_h2: "Reglas de transporte al salir de Rusia", rules_p: "Principales restricciones a la exportación de bienes y transporte en avión desde aeropuertos rusos según decretos aduaneros y reglas.",
+  r1_title: "Líquidos en equipaje de mano", r1_num: "100 ml", r1_p: "Capacidad máxima de un solo envase.",
+  r1_li1: "Líquidos, geles y aerosoles deben estar en envases de no más de 100 ml (por ejemplo, champú, pasta de dientes, perfume).", r1_li2: "Todos los envases deben colocarse en una bolsa transparente con cierre.",
+  r1_li3: "El volumen de la bolsa no debe superar 1 litro.", r1_li4: "Una bolsa por pasajero.", r1_li5: "No se permiten envases de más de 100 ml, incluso si no están llenos (por ejemplo, una botella de 200 ml con 50 ml de líquido está prohibida).",
+  r1_note: "Se prevén excepciones para medicamentos esenciales, dietas especiales y alimentos para bebés (por ejemplo, leche para bebés, insulina). Consulte las condiciones con la aerolínea.",
+  r2_title: "Divisas extranjeras en efectivo", r2_num: "10.000 $", r2_p: "Equivalente máximo de divisas extranjeras en efectivo permitido para la exportación desde Rusia por una persona física.",
+  r2_li1: "El monto se calcula al tipo de cambio oficial del Banco Central de Rusia en la fecha de exportación (por ejemplo, si lleva 9 000 €, esto es aproximadamente 9 800 $).", r2_li2: "La restricción también se aplica a los menores de edad (por ejemplo, un niño tampoco puede llevar más de 10 000 $).", r2_li3: "Está prohibido exportar más de la cantidad establecida, incluso si se llena una declaración (por ejemplo, 15 000 $ no se pueden exportar incluso con declaración).",
+  r3_title: "Declaración de efectivo", r3_num: "Más de 10.000 $", r3_p: "Al cruzar la frontera aduanera de la UEE, se tiene en cuenta el monto total de efectivo en rublos y divisas para determinar la necesidad de una declaración.",
+  r3_li1: "El monto se calcula en equivalente en USD (por ejemplo, 500 000 ₽ + 6 000 € = monto total en $).", r3_li2: "Si se supera el umbral, el efectivo debe declararse en la aduana (por ejemplo, si lleva 12 000 $, debe llenar una declaración).", r3_li3: "La declaración no anula la prohibición de exportar divisas extranjeras en efectivo por encima del límite establecido (por ejemplo, 15 000 $ no se pueden exportar incluso con declaración).",
+  r4_title: "Rublos rusos", r4_num: "Depende del país", r4_p: "No hay una restricción general sobre la exportación de rublos para todos los destinos, pero se aplican reglas especiales a algunos países.",
+  r4_li1: "Al exportar a países de la UEE, Azerbaiyán, Tayikistán y Uzbekistán, se aplica una restricción de más de 1 millón de rublos por persona (por ejemplo, a Kazajistán se pueden llevar hasta 1 millón de ₽).", r4_li2: "Se prevén ciertas excepciones, incluida la presencia de documentos bancarios y el cumplimiento de las condiciones en el punto de control (por ejemplo, si tiene un certificado bancario para la transferencia).", r4_li3: "Consulte los requisitos actuales para el país de destino antes de viajar (por ejemplo, infórmese sobre las restricciones en el sitio web de aduanas).",
+  r5_title: "Equipaje de mano y facturado", r5_num: "Según la aerolínea", r5_p: "No hay un límite de peso único para todas las aerolíneas.",
+  r5_li1: "Consulte el peso permitido para el equipaje de mano (por ejemplo, generalmente 5-10 kg).", r5_li2: "Consulte las dimensiones de su bolso o maleta (por ejemplo, 55x40x20 cm).", r5_li3: "Aclare la franquicia de equipaje facturado en su billete (por ejemplo, 20-30 kg).", r5_li4: "Las reglas dependen de la aerolínea y la tarifa (por ejemplo, las aerolíneas de bajo costo pueden no incluir equipaje).",
+  r6_title: "Medicamentos", r6_num: "Según sea necesario", r6_p: "Se aplican requisitos especiales a ciertos medicamentos.",
+  r6_li1: "Algunos medicamentos pueden requerir receta o documentos médicos (por ejemplo, para antibióticos, medicamentos psicotrópicos).", r6_li2: "Se aplican reglas especiales a los medicamentos que contienen sustancias controladas (por ejemplo, los medicamentos con codeína requieren receta).", r6_li3: "Consulte las normas de exportación para el medicamento específico y los requisitos del país de destino (por ejemplo, infórmese si el medicamento está permitido en el país de destino).",
+  r7_title: "Bienes culturales", r7_num: "Pueden requerir permisos", r7_p: "Se necesitan documentos para la exportación de ciertos objetos, el Ministerio de Cultura emite el documento correspondiente.",
+  r7_li1: "Ciertos objetos de arte antiguos (por ejemplo, pinturas, iconos de más de 50 años).", r7_li2: "Objetos antiguos con valor cultural (por ejemplo, muebles antiguos, monedas).", r7_li3: "Documentos históricos y objetos de colección específicos (por ejemplo, materiales de archivo, filatelia).",
+  r7_note: "No todos los objetos antiguos se consideran automáticamente bienes culturales. Los requisitos dependen del objeto específico (por ejemplo, se necesita un dictamen de experto para exportar una pintura).",
+  r8_title: "Mercancías y efectos personales", r8_num: "Depende del artículo", r8_p: "No todos los objetos pueden exportarse libremente al extranjero.",
+  r8_li1: "Algunas mercancías están sujetas a prohibiciones o restricciones (por ejemplo, armas, drogas).", r8_li2: "Se requieren permisos para ciertas categorías (por ejemplo, para armas, animales raros).", r8_li3: "Los lotes comerciales pueden requerir un procedimiento de registro diferente (por ejemplo, si lleva 10 teléfonos idénticos, esto es un lote comercial).", r8_li4: "Consulte las restricciones para las mercancías específicas antes de viajar (por ejemplo, infórmese si puede llevar alcohol, tabaco).",
+  warning_strong: "¡Importante!", warning_text: "Las normas aduaneras rusas, la seguridad aérea y los requisitos del país de destino son diferentes. El permiso de exportación desde Rusia no implica automáticamente permiso de importación en otro país. El peso del equipaje lo fija la aerolínea. Los decretos aduaneros y reglas se actualizan constantemente, verifique la información actual antes de viajar.",
+  sources_h3: "Fuentes oficiales para verificar normas", source_1: "Servicio Federal de Aduanas", source_2: "Ministerio de Transporte de Rusia", source_3: "Banco Central de Rusia",
+  helper_label: "AYUDA INTERACTIVA", helper_h2: "¿Qué pasillo elegir?", helper_p: "Responda las preguntas. La ayuda da una indicación preliminar pero no sustituye la decisión del inspector.",
+  q1: "1. ¿Tiene efectivo de más de 10.000 $ en equivalente?", q2: "2. ¿Tiene efectos personales por valor de más de 10.000 €?", q3: "3. ¿Tiene armas, medicamentos con receta o bienes culturales?",
+  ans_yes: "Sí", ans_no: "No", ans_unsure: "No estoy seguro", btn_helper: "Obtener indicación",
+  helper_alert: "Responda las tres preguntas para obtener una indicación.",
+  helper_red_title: "Vaya al pasillo rojo o consulte a un agente.",
+  helper_red_text: "Sus respuestas sugieren bienes o circunstancias que podrían requerir declaración o verificación adicional.",
+  helper_green_title: "El pasillo verde es probablemente adecuado.",
+  helper_green_text: "Sus respuestas indican que no hay bienes que requieran declaración. Aun así, verifique las restricciones actuales.",
+  faq_label: "PREGUNTAS FRECUENTES", faq_h2: "¿Qué más es importante saber?",
+  faq1_q: "¿Puedo pasar por el pasillo verde si tengo dudas?", faq1_a: "Si no está seguro de si un objeto debe declararse, consulte a un agente de aduanas antes de pasar. No elija el pasillo verde al azar (por ejemplo, si no sabe si debe declarar un jarrón antiguo, es mejor preguntar).",
+  faq2_q: "¿Los efectos personales ordinarios deben declararse?", faq2_a: "Los efectos personales ordinarios generalmente no requieren una declaración separada (por ejemplo, ropa, teléfono, portátil). Sin embargo, se aplican restricciones especiales a ciertas categorías de mercancías (por ejemplo, si lleva 5 teléfonos idénticos, esto puede ser un lote comercial).",
+  faq3_q: "¿Puedo llevar una botella de agua en mi equipaje de mano?", faq3_a: "Como regla general, los líquidos en el equipaje de mano deben estar en envases de no más de 100 ml y colocarse en una sola bolsa transparente de hasta 1 litro (por ejemplo, puede llevar 10 frascos de 100 ml cada uno). Se aplican excepciones para medicamentos esenciales y alimentos para bebés (por ejemplo, leche para bebés, insulina).",
+  faq4_q: "¿Puedo exportar más de 10.000 $ si declaro el dinero?", faq4_a: "No. La declaración no anula la prohibición actual de exportar divisas extranjeras en efectivo de Rusia que superen el equivalente a 10.000 USD por persona (por ejemplo, 15 000 $ no se pueden exportar incluso con declaración).",
+  faq5_q: "¿Son las mismas reglas en todos los aeropuertos?", faq5_a: "Los requisitos federales básicos se aplican en toda Rusia (por ejemplo, las reglas de declaración de efectivo son las mismas en Moscú y Vladivostok), pero las franquicias de equipaje las fijan las aerolíneas y la organización del control puede variar (por ejemplo, diferentes aeropuertos pueden tener diferentes disposiciones de pasillos).",
+  footer_h2: "Sistema de dos pasillos", footer_p1: "Proyecto informativo sobre normas aduaneras y transporte de bienes.", footer_p2: "Los materiales son solo informativos. Verifique los requisitos oficiales antes de viajar.", footer_p3: "© 2026. Proyecto informativo.",
+  lang_title: "Elegir idioma", lang_status: "Idioma ruso original"
+ },
+ zh: {
+  page_title: "双通道系统 — 俄罗斯海关规定",
+  logo_span: "通道",
+  nav_about: "关于系统", nav_corridors: "通道", nav_process: "流程",
+  nav_rules: "运输规则", nav_helper: "助手", nav_faq: "常见问题",
+  hero_eyebrow: "信息项目",
+  hero_h1: "海关双通道系统",
+  hero_p: "了解红色和绿色通道的区别，哪些物品需要申报，以及从俄罗斯机场起飞前需要了解的重要规则。",
+  btn_primary: "了解通道", btn_outline: "运输规则",
+  about_label: "关于系统", about_h2: "什么是双通道系统？",
+  about_p: "这是一种海关监管组织方式，有助于将需要申报物品的乘客与没有此类物品的乘客分开。",
+  notice_strong: "注意：",
+  notice_text: "红色和绿色通道属于海关监管。它们不能替代航班值机、护照检查或航空安全检查。不同机场的监管组织可能有所不同。",
+  corr_label: "两种选择", corr_h2: "红色和绿色通道",
+  corr_p: "选择取决于乘客是否有需要申报的物品或现金。",
+  red_h3: "红色通道", red_p: "适用于需要填写海关申报表或向海关检查员报告运输物品信息的乘客。",
+  red_li1: "必须申报的物品（例如，超过10,000美元的现金、武器、文化财产）。",
+  red_li2: "：出口需要许可证的物品（例如，稀有植物、动物）。",
+  red_li3: "：需要文件的文化财产（例如，古董、圣像）。",
+  red_li4: "：申报规则规定的现金和货币工具（例如，支票、本票）。",
+  red_li5: "：受出口限制的其他物品（例如，战略重要材料）。",
+  green_h3: "绿色通道", green_p: "适用于没有必须海关申报物品的乘客，并能在必要时确认这一点。",
+  green_li1: "不需要申报的个人物品（例如，衣服、洗漱用品）。",
+  green_li2: "：供个人使用的普通物品（例如，手机、笔记本电脑、相机）。",
+  green_li3: "：不受出口限制的物品（例如，纪念品、书籍）。",
+  green_li4: "：没有需要许可证的物品（例如，没有武器、处方药）。",
+  corr_notice: "通过绿色通道意味着乘客声明没有需要海关申报的物品。如果您选择了绿色通道，不要越过海关控制线——这是检查区开始的边界。如果有疑问，最好在通过检查前咨询海关工作人员。",
+  proc_label: "操作流程", proc_h2: "海关检查如何进行？", proc_p: "乘客需要了解的主要步骤。",
+  step1_h: "准备", step1_p: "检查行李、文件、携带物品的出口规定以及您要访问的国家的进口/出口规则（例如，了解酒精、烟草、药品的限制）。",
+  step2_h: "物品检查", step2_p: "确定是否有需要申报或许可的物品（例如，武器、文化财产、大额现金）。",
+  step3_h: "选择通道", step3_p: "如果需要申报，请走红色通道。如果没有需要申报的，请使用绿色通道。",
+  step4_h: "检查", step4_p: "如有必要，向海关工作人员出示物品和文件（例如，申报表、许可证、收据）。",
+  rules_label: "乘客须知", rules_h2: "从俄罗斯出发时的物品运输规则", rules_p: "根据海关法令和规则，从俄罗斯机场乘坐飞机出口物品和携带物品的主要限制。",
+  r1_title: "随身行李中的液体", r1_num: "100 毫升", r1_p: "单个容器的最大容量。",
+  r1_li1: "液体、凝胶和气溶胶必须装在容量不超过100毫升的容器中（例如，洗发水、牙膏、香水）。", r1_li2: "所有容器必须放在透明的可重新密封的袋子中。",
+  r1_li3: "袋子的体积不得超过1升。", r1_li4: "每位乘客限带一个袋子。", r1_li5: "不允许携带超过100毫升的容器，即使未装满（例如，200毫升瓶装50毫升液体是被禁止的）。",
+  r1_note: "必需药品、特殊饮食和婴儿食品有例外情况（例如，婴儿奶粉、胰岛素）。请向航空公司确认条件。",
+  r2_title: "外币现金", r2_num: "10,000 美元", r2_p: "允许个人从俄罗斯出口的外币现金最大等值金额。",
+  r2_li1: "金额按出口当日俄罗斯中央银行的官方汇率计算（例如，如果您携带9,000欧元，约合9,800美元）。", r2_li2: "此限制也适用于未成年人（例如，儿童也不能携带超过10,000美元）。", r2_li3: "即使填写了申报表，也禁止出口超过规定金额的现金（例如，即使有申报表也不能出口15,000美元）。",
+  r3_title: "现金申报", r3_num: "超过 10,000 美元", r3_p: "穿越欧亚经济联盟海关边境时，卢布和外币现金总额将被考虑以确定是否需要申报。",
+  r3_li1: "金额按美元等值计算（例如，500,000卢布 + 6,000欧元 = 美元总额）。", r3_li2: "如果超过阈值，必须向海关申报现金（例如，如果您携带12,000美元，需要填写申报表）。", r3_li3: "申报并不能取消禁止出口超过规定限额的外币现金的规定（例如，即使有申报表也不能出口15,000美元）。",
+  r4_title: "俄罗斯卢布", r4_num: "取决于国家", r4_p: "对所有目的地没有普遍的卢布出口限制，但对某些国家有特殊规定。",
+  r4_li1: "出口到欧亚经济联盟国家、阿塞拜疆、塔吉克斯坦和乌兹别克斯坦时，每人限制超过100万卢布（例如，到哈萨克斯坦可以携带最多100万卢布）。", r4_li2: "规定了某些例外情况，包括拥有银行文件和满足过境点条件（例如，如果您有银行转账证明）。", r4_li3: "旅行前请查看目的地国家的最新要求（例如，在海关网站上了解限制）。",
+  r5_title: "随身行李和托运行李", r5_num: "按航空公司规定", r5_p: "所有航空公司没有统一的重量限制。",
+  r5_li1: "检查允许的随身行李重量（例如，通常为5-10公斤）。", r5_li2: "检查包或行李箱的尺寸（例如，55x40x20厘米）。", r5_li3: "在机票中确认托运行李限额（例如，20-30公斤）。", r5_li4: "规则取决于航空公司和票价（例如，廉价航空公司可能不包括行李）。",
+  r6_title: "药品", r6_num: "根据需要", r6_p: "某些药品有特殊要求。",
+  r6_li1: "某些药品可能需要处方或医疗文件（例如，抗生素、精神药物）。", r6_li2: "含有受控物质的药品适用特殊规则（例如，含可待因的药物需要处方）。", r6_li3: "检查特定药品的出口规则和目的地国家的要求（例如，了解目的地国家是否允许该药物）。",
+  r7_title: "文化财产", r7_num: "可能需要许可证", r7_p: "出口某些物品需要文件，文化部颁发相应的文件。",
+  r7_li1: "某些古董艺术品（例如，50年以上的绘画、圣像）。", r7_li2: "具有文化价值的古董物品（例如，古董家具、硬币）。",
+  r7_li3: "历史文献和特定收藏品（例如，档案材料、集邮）。",
+  r7_note: "并非所有旧物品都自动被视为文化财产。要求取决于具体物品（例如，出口绘画需要专家意见）。",
+  r8_title: "商品和个人物品", r8_num: "取决于物品", r8_p: "并非所有物品都可以自由出口到国外。",
+  r8_li1: "某些物品受禁令或限制（例如，武器、毒品）。", r8_li2: "某些类别需要许可证（例如，武器、稀有动物）。", r8_li3: "商业批次可能需要不同的注册程序（例如，如果您携带10部相同的手机，这是商业批次）。", r8_li4: "旅行前检查特定物品的限制（例如，了解是否可以携带酒精、烟草）。",
+  warning_strong: "重要！", warning_text: "俄罗斯海关规定、航空安全规则和目的地国家要求是不同的规范。允许从俄罗斯出口并不自动意味着允许进入其他国家。行李重量限制由航空公司设定。海关法令和规则不断更新，旅行前请查看最新信息。",
+  sources_h3: "查询规则的官方来源", source_1: "联邦海关署", source_2: "俄罗斯交通部", source_3: "俄罗斯中央银行",
+  helper_label: "互动提示", helper_h2: "选择哪个通道？", helper_p: "回答问题。助手提供初步提示，但不能取代海关检查员的决定。",
+  q1: "1. 你有超过10,000美元等值的现金吗？", q2: "2. 你有价值超过10,000欧元的个人物品吗？", q3: "3. 你有武器、处方药或文化财产吗？",
+  ans_yes: "是", ans_no: "否", ans_unsure: "不确定", btn_helper: "获取提示",
+  helper_alert: "回答所有三个问题以获取提示。",
+  helper_red_title: "前往红色通道或咨询海关工作人员。",
+  helper_red_text: "你的回答表明可能有需要申报或额外检查的物品或情况。在通过检查前明确要求。",
+  helper_green_title: "绿色通道可能适合你。",
+  helper_green_text: "你的回答表明没有需要申报的物品。尽管如此，请在通过前检查当前的限制和出口要求。",
+  faq_label: "常见问题", faq_h2: "还有什么重要的？",
+  faq1_q: "如果我有疑问，可以走绿色通道吗？", faq1_a: "如果不确定某物品是否需要申报，请在通过前咨询海关工作人员。不要随意选择绿色通道（例如，如果您不知道是否需要申报古董花瓶，最好询问）。",
+  faq2_q: "普通个人物品需要申报吗？", faq2_a: "普通个人物品通常不需要单独申报（例如，衣服、手机、笔记本电脑）。但是，某些类别的物品适用特殊限制（例如，如果您携带5部相同的手机，这可能是商业批次）。",
+  faq3_q: "我可以在随身行李中携带一瓶水吗？", faq3_a: "一般来说，随身行李中的液体必须装在不超过100毫升的容器中，并放在一个不超过1升的透明袋子中（例如，您可以携带10个100毫升的瓶子）。必需药品和婴儿食品有例外（例如，婴儿奶粉、胰岛素）。",
+  faq4_q: "如果我申报了现金，可以携带超过10,000美元出境吗？", faq4_a: "不可以。申报并不能取消目前禁止个人从俄罗斯携带超过等值10,000美元的外币现金出境的规定（例如，即使有申报表也不能出口15,000美元）。",
+  faq5_q: "所有机场的规则都一样吗？", faq5_a: "基本联邦要求适用于整个俄罗斯（例如，现金申报规则在莫斯科和符拉迪沃斯托克相同），但行李限额由航空公司设定，且检查组织可能有所不同（例如，不同机场的通道布局可能不同）。",
+  footer_h2: "双通道系统", footer_p1: "关于海关规则和物品运输的信息项目。", footer_p2: "网站材料仅供参考。旅行前请查看最新的官方要求。", footer_p3: "© 2026. 信息项目。",
+  lang_title: "选择语言", lang_status: "原始俄语"
+ }
+};
+
+const languages=[
+ {code:"ru",flag:"🇷🇺",name:"Русский"},
+ {code:"en",flag:"🇬🇧",name:"English"},
+ {code:"de",flag:"🇩🇪",name:"Deutsch"},
+ {code:"fr",flag:"🇫🇷",name:"Français"},
+ {code:"es",flag:"🇪🇸",name:"Español"},
+ {code:"zh",flag:"🇨🇳",name:"中文"}
+];
+
+const languageGrid=document.getElementById("languageGrid");
+const languagePanel=document.getElementById("languagePanel");
+const languageStatus=document.getElementById("languageStatus");
+
+let currentLanguage="ru";
+
+/* СОЗДАНИЕ КНОПОК ЯЗЫКОВ */
+languages.forEach(language=>{
+ const button=document.createElement("button");
+ button.className="language-option";
+ button.innerHTML=language.flag+" "+language.name;
+ button.title=language.name;
+ button.setAttribute("aria-label",language.name);
+ button.dataset.language=language.code;
+
+ if(language.code==="ru"){
+  button.classList.add("active");
+ }
+
+ button.addEventListener("click",()=>{
+  changeLanguage(language.code);
+ });
+
+ languageGrid.appendChild(button);
+});
+
+/* ОТКРЫТИЕ И ЗАКРЫТИЕ ПАНЕЛИ */
+document.getElementById("languageMainButton").addEventListener("click",()=>{
+ languagePanel.classList.toggle("open");
+});
+
+document.getElementById("languageClose").addEventListener("click",()=>{
+ languagePanel.classList.remove("open");
+});
+
+/* ФУНКЦИЯ ПРИМЕНЕНИЯ ПЕРЕВОДА */
+function applyTranslation(langCode) {
+ const t = translations[langCode];
+ if (!t) return;
+
+ document.documentElement.lang = langCode;
+ languageStatus.textContent = t.lang_status;
+
+ document.querySelectorAll('[data-key]').forEach(el => {
+  const key = el.getAttribute('data-key');
+  if (t[key]) {
+   el.innerHTML = t[key];
+  }
+ });
+}
+
+/* ПЕРЕКЛЮЧЕНИЕ ЯЗЫКА */
+function changeLanguage(code){
+ currentLanguage = code;
+
+ document.querySelectorAll(".language-option").forEach(button=>{
+  button.classList.toggle("active", button.dataset.language === code);
+ });
+
+ applyTranslation(code);
+ languagePanel.classList.remove("open");
+}
+
+applyTranslation("ru");
+</script>
+
+</body>
+</html>
