@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101d35">
+<title>Система двух коридоров — таможенные правила России</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#17243b;background:#f5f7fb;line-height:1.6}
+a{color:inherit}
+header{background:#101d35;color:white;position:sticky;top:0;z-index:100;box-shadow:0 5px 25px #0002}
+.navigation{max-width:1250px;margin:auto;padding:16px 25px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:19px;font-weight:800;text-decoration:none;white-space:nowrap}
+.logo span{color:#68a5ff}
+.nav-links{display:flex;align-items:center;gap:23px}
+.nav-links a{text-decoration:none;color:#dce5f5;font-size:14px;transition:.2s}
+.nav-links a:hover{color:white}
+.menu-button{display:none;border:0;background:transparent;color:white;font-size:27px;cursor:pointer}
+.hero{background:radial-gradient(circle at 85% 20%,#315c9b 0,transparent 32%),linear-gradient(130deg,#101d35,#1d3760);color:white;padding:105px 7% 100px}
+.hero-content{max-width:1150px;margin:auto}
+.eyebrow{display:inline-block;color:#a9cbff;font-size:13px;font-weight:800;letter-spacing:2px;margin-bottom:20px}
+.hero h1{font-size:clamp(36px,6vw,65px);line-height:1.12;max-width:850px;margin-bottom:24px}
+.hero p{max-width:680px;color:#d3deef;font-size:17px;margin-bottom:32px}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:13px}
+.button{display:inline-block;padding:14px 23px;border-radius:10px;font-weight:700;text-decoration:none;transition:.2s}
+.button-primary{background:#4c8df0;color:white}
+.button-primary:hover{background:#3475d6;transform:translateY(-2px)}
+.button-outline{border:1px solid #8da6c9;color:white}
+.button-outline:hover{background:#ffffff18}
+.section{padding:85px 7%}
+.section-white{background:white}
+.section-heading{max-width:760px;margin:0 auto 45px;text-align:center}
+.section-label{color:#477bc4;font-size:12px;font-weight:800;letter-spacing:2px}
+.section-heading h2{font-size:clamp(28px,4vw,42px);line-height:1.2;margin:13px 0}
+.section-heading p{color:#68778e}
+.corridor-grid{max-width:1150px;margin:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:25px}
+.corridor-card{background:white;padding:35px;border-radius:22px;border:1px solid #e6eaf0;box-shadow:0 12px 35px #152b4b0b}
+.corridor-card.red{border-top:6px solid #e34d58}
+.corridor-card.green{border-top:6px solid #27a66a}
+.corridor-symbol{font-size:40px;margin-bottom:15px}
+.corridor-card h3{font-size:27px;margin-bottom:12px}
+.red h3{color:#d83f4b}
+.green h3{color:#20935d}
+.corridor-card p,.corridor-card li{color:#64748b;font-size:15px}
+.corridor-card ul{padding-left:20px;margin-top:15px}
+.corridor-card li{margin-bottom:9px}
+.notice{max-width:1150px;margin:28px auto 0;padding:20px 23px;border-radius:13px;background:#edf4ff;color:#355783;border:1px solid #d5e5fb}
+.steps{max-width:1000px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{background:#f5f7fb;padding:25px;border-radius:17px}
+.step-number{width:38px;height:38px;display:grid;place-items:center;background:#dceaff;color:#3269b4;border-radius:50%;font-weight:800;margin-bottom:15px}
+.step h3{font-size:17px;margin-bottom:8px}
+.step p{font-size:14px;color:#68778e}
+.rules-section{background:#f1f5fa}
+.rules-grid{max-width:1250px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.rule-card{background:white;border:1px solid #e3eaf3;border-radius:20px;padding:27px;box-shadow:0 8px 25px #14284b0d}
+.rule-icon{font-size:32px;margin-bottom:13px}
+.rule-card h3{font-size:20px;margin-bottom:12px}
+.rule-number{color:#315fa8;font-size:27px;font-weight:800;margin:10px 0}
+.rule-card p,.rule-card li{color:#64748b;font-size:14px;line-height:1.7}
+.rule-card ul{padding-left:19px;margin-top:12px}
+.rule-card li{margin-bottom:7px}
+.rule-note{background:#edf4ff;padding:12px;border-radius:10px;margin-top:15px}
+.rules-warning{max-width:1250px;margin:28px auto 0;padding:22px;background:#fff3df;border:1px solid #f3d6a5;border-radius:15px;color:#80551c;line-height:1.7}
+.rules-sources{max-width:1250px;margin:30px auto 0}
+.rules-sources h3{margin-bottom:12px}
+.rules-sources a{display:inline-block;color:#315fa8;font-weight:700;margin:5px 18px 5px 0;text-decoration:none}
+.rules-sources a:hover{text-decoration:underline}
+.helper-box{max-width:850px;margin:auto;padding:35px;background:white;border-radius:22px;box-shadow:0 10px 35px #152b4b0d}
+.question{padding:20px 0;border-bottom:1px solid #e8edf4}
+.question:last-of-type{border-bottom:0}
+.question h3{font-size:17px;margin-bottom:13px}
+.answers{display:flex;flex-wrap:wrap;gap:10px}
+.answer{border:1px solid #d7dfeb;background:white;padding:10px 17px;border-radius:9px;cursor:pointer;color:#33445d;font-size:14px}
+.answer.selected{background:#e7f0ff;border-color:#4c8df0;color:#245ca8;font-weight:700}
+.helper-submit{border:0;background:#315fa8;color:white;padding:14px 22px;border-radius:10px;font-weight:700;cursor:pointer;margin-top:22px;font-size:15px}
+.helper-result{display:none;margin-top:22px;padding:20px;border-radius:12px;line-height:1.7}
+.helper-result.red-result{display:block;background:#fff0f0;color:#a52e38}
+.helper-result.green-result{display:block;background:#eaf8f0;color:#18764a}
+.faq-list{max-width:900px;margin:auto}
+.faq-item{background:white;border:1px solid #e6eaf0;border-radius:13px;margin-bottom:12px;overflow:hidden}
+.faq-question{width:100%;padding:20px;text-align:left;border:0;background:white;font-size:16px;font-weight:700;color:#17243b;cursor:pointer;display:flex;justify-content:space-between;gap:15px}
+.faq-answer{display:none;padding:0 20px 20px;color:#68778e;font-size:14px}
+.faq-item.open .faq-answer{display:block}
+footer{background:#101d35;color:#d3deef;padding:45px 7%;text-align:center}
+footer p{font-size:13px;color:#9eacc2;margin-top:10px}
+
+/* Переключатель языков */
+.language-widget{position:fixed;right:22px;bottom:22px;z-index:1000}
+.language-main-button{width:58px;height:58px;border:0;border-radius:50%;background:#fff;box-shadow:0 5px 25px #0003;font-size:30px;cursor:pointer}
+.language-panel{display:none;position:absolute;right:0;bottom:70px;width:min(330px,calc(100vw - 30px));padding:17px;background:white;border-radius:18px;box-shadow:0 8px 35px #0003}
+.language-panel.open{display:block}
+.language-panel-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.language-panel-header strong{font-size:16px}
+.language-close{border:0;background:#edf1f7;border-radius:50%;width:30px;height:30px;font-size:20px;cursor:pointer}
+.language-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:4px}
+.language-option{width:100%;height:43px;border-radius:8px;border:2px solid #e3eaf3;background:#f7f9fc;font-size:14px;cursor:pointer;display:grid;place-items:center;transition:.15s;font-weight:bold;}
+.language-option:hover{transform:scale(1.05);border-color:#4c8df0}
+.language-option.active{border:3px solid #4c8df0;background:#e7f0ff;color:#245ca8}
+.language-status{font-size:12px;color:#64748b;margin-top:13px;min-height:18px;text-align:center;}
+
+@media(max-width:950px){
+.rules-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.steps{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:700px){
+.menu-button{display:block}
+.nav-links{display:none;position:absolute;top:65px;left:0;right:0;background:#101d35;padding:20px 25px;flex-direction:column;align-items:flex-start;gap:18px}
+.nav-links.active{display:flex}
+.hero{padding:75px 6%}
+.section{padding:65px 6%}
+.corridor-grid,.rules-grid,.steps{grid-template-columns:1fr}
+.corridor-card,.helper-box{padding:25px}
+}
+</style>
+</head>
+
+<body>
+<header>
+<nav class="navigation">
+<a class="logo" href="#home">ДВА <span>КОРИДОРА</span></a>
+<button class="menu-button" onclick="toggleMenu()" aria-label="Открыть меню">☰</button>
+<div class="nav-links" id="navLinks">
+<a href="#about" onclick="closeMenu()">О системе</a>
+<a href="#corridors" onclick="closeMenu()">Коридоры</a>
+<a href="#process" onclick="closeMenu()">Порядок действий</a>
+<a href="#rules" onclick="closeMenu()">Правила перевозки</a>
+<a href="#helper" onclick="closeMenu()">Помощник</a>
+<a href="#faq" onclick="closeMenu()">Вопросы</a>
+</div>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="hero-content">
+<span class="eyebrow">ИНФОРМАЦИОННЫЙ ПРОЕКТ</span>
+<h1>Система двух коридоров на таможне</h1>
+<p>Разбираемся, чем отличаются красный и зелёный коридоры, какие товары нужно декларировать и какие правила важно знать перед вылетом из аэропорта России.</p>
+<div class="hero-buttons">
+<a class="button button-primary" href="#corridors">Узнать о коридорах</a>
+<a class="button button-outline" href="#rules">Правила перевозки</a>
+</div>
+</div>
+</section>
+
+<section class="section section-white" id="about">
+<div class="section-heading">
+<span class="section-label">О СИСТЕМЕ</span>
+<h2>Что такое система двух коридоров?</h2>
+<p>Это способ организации таможенного контроля, который помогает разделить пассажиров на тех, кому необходимо заявить о перевозимых товарах, и тех, у кого таких товаров нет.</p>
+</div>
+<div class="notice"><strong>Обрати внимание:</strong> красный и зелёный коридоры относятся к таможенному контролю. Они не заменяют регистрацию на рейс, паспортный контроль и досмотр службы авиационной безопасности. Не во всех аэропортах и пунктах пропуска организация контроля выглядит одинаково.</div>
+</section>
+
+<section class="section" id="corridors">
+<div class="section-heading">
+<span class="section-label">ДВА ВАРИАНТА</span>
+<h2>Красный и зелёный коридоры</h2>
+<p>Выбор зависит от того, есть ли у пассажира товары или деньги, которые необходимо декларировать.</p>
+</div>
+<div class="corridor-grid">
+<article class="corridor-card red">
+<div class="corridor-symbol">🔴</div>
+<h3>Красный коридор</h3>
+<p>Предназначен для пассажиров, которым необходимо заполнить таможенную декларацию или сообщить таможенному инспектору сведения о перевозимых товарах.</p>
+<ul>
+<li>Товары, для которых обязательно декларирование.</li>
+<li>Предметы, вывоз которых требует разрешительных документов.</li>
+<li>Культурные ценности, если для них нужны документы.</li>
+<li>Наличные деньги и денежные инструменты в случаях, предусмотренных правилами декларирования.</li>
+<li>Другие товары, подпадающие под ограничения вывоза.</li>
+</ul>
+</article>
+<article class="corridor-card green">
+<div class="corridor-symbol">🟢</div>
+<h3>Зелёный коридор</h3>
+<p>Предназначен для пассажиров, у которых нет товаров, подлежащих обязательному таможенному декларированию, и которые могут подтвердить это при необходимости.</p>
+<ul>
+<li>Личные вещи, не требующие декларирования.</li>
+<li>Обычные предметы для личного пользования.</li>
+<li>Товары, не подпадающие под ограничения вывоза.</li>
+<li>Отсутствие товаров, для которых нужны разрешения.</li>
+</ul>
+</article>
+</div>
+<div class="notice">Проход через зелёный коридор означает заявление пассажира об отсутствии товаров, подлежащих таможенному декларированию. Если сомневаешься, лучше обратиться к сотруднику таможни до прохождения контроля.</div>
+</section>
+
+<section class="section section-white" id="process">
+<div class="section-heading">
+<span class="section-label">ПОРЯДОК ДЕЙСТВИЙ</span>
+<h2>Как проходит таможенный контроль?</h2>
+<p>Основные этапы, которые полезно знать пассажиру.</p>
+</div>
+<div class="steps">
+<article class="step"><div class="step-number">1</div><h3>Подготовка</h3><p>Проверь багаж, документы и правила вывоза перевозимых вещей.</p></article>
+<article class="step"><div class="step-number">2</div><h3>Проверка товаров</h3><p>Определи, есть ли среди вещей предметы, которые нужно декларировать или для которых нужны разрешения.</p></article>
+<article class="step"><div class="step-number">3</div><h3>Выбор коридора</h3><p>Если требуется декларация — обратись в красный коридор. Если декларировать нечего — используй зелёный, если он предусмотрен.</p></article>
+<article class="step"><div class="step-number">4</div><h3>Контроль</h3><p>При необходимости предъяви товары и документы сотруднику таможни.</p></article>
+</div>
+</section>
+
+<section class="section rules-section" id="rules">
+<div class="section-heading">
+<span class="section-label">ПАМЯТКА ПАССАЖИРУ</span>
+<h2>Правила перевозки вещей при вылете из России</h2>
+<p>Основные ограничения на вывоз товаров и перевозку вещей в самолёте из российских аэропортов.</p>
+</div>
+<div class="rules-grid">
+<article class="rule-card">
+<div class="rule-icon">💧</div><h3>Жидкости в ручной клади</h3><div class="rule-number">100 мл</div>
+<p>Максимальная вместимость одной ёмкости.</p>
+<ul>
+<li>Жидкости, гели и аэрозоли должны быть в ёмкостях вместимостью не более 100 мл.</li>
+<li>Все ёмкости помещаются в прозрачный закрывающийся пакет.</li>
+<li>Объём пакета — не более 1 литра.</li>
+<li>Один пакет на пассажира.</li>
+<li>Ёмкость больше 100 мл не допускается, даже если она заполнена не полностью.</li>
+</ul>
+<p class="rule-note">Для необходимых лекарств, специального питания и детского питания предусмотрены исключения. Уточняй условия у авиакомпании.</p>
+</article>
+<article class="rule-card">
+<div class="rule-icon">💵</div><h3>Иностранная наличная валюта</h3><div class="rule-number">10 000 $</div>
+<p>Максимальный эквивалент иностранной наличной валюты, разрешённый к вывозу из России одним физическим лицом.</p>
+<ul>
+<li>Сумма рассчитывается по официальному курсу Центрального банка России на дату вывоза.</li>
+<li>Ограничение распространяется и на несовершеннолетних.</li>
+<li>Вывозить больше установленной суммы запрещено, даже если заполнить декларацию.</li>
+</ul>
+</article>
+<article class="rule-card">
+<div class="rule-icon">💰</div><h3>Декларирование наличных</h3><div class="rule-number">Свыше 10 000 $</div>
+<p>При перемещении через таможенную границу ЕАЭС общая сумма наличных рублей и иностранной валюты учитывается для определения необходимости декларации.</p>
+<ul>
+<li>Сумма рассчитывается в долларовом эквиваленте.</li>
+<li>При превышении порога наличные деньги подлежат таможенному декларированию.</li>
+<li>Декларация не отменяет запрет на вывоз иностранной наличной валюты сверх установленного лимита.</li>
+</ul>
+</article>
+<article class="rule-card">
+<div class="rule-icon">🇷🇺</div><h3>Российские рубли</h3><div class="rule-number">Зависит от страны</div>
+<p>Общего ограничения на вывоз рублей для всех направлений нет, но для некоторых стран действуют специальные правила.</p>
+<ul>
+<li>При вывозе в страны ЕАЭС, Азербайджан, Таджикистан и Узбекистан действует ограничение свыше 1 миллиона рублей на физическое лицо.</li>
+<li>Предусмотрены отдельные исключения, в том числе при наличии банковских документов и выполнении условий по пункту пропуска.</li>
+<li>Перед поездкой проверь актуальные требования для страны назначения.</li>
+</ul>
+</article>
+<article class="rule-card">
+<div class="rule-icon">🧳</div><h3>Ручная кладь и багаж</h3><div class="rule-number">По правилам авиакомпании</div>
+<p>Единого ограничения по весу для всех авиакомпаний нет.</p>
+<ul>
+<li>Проверь допустимый вес ручной клади.</li>
+<li>Проверь размеры сумки или чемодана.</li>
+<li>Уточни норму зарегистрированного багажа в билете.</li>
+<li>Правила зависят от авиакомпании и тарифа.</li>
+</ul>
+</article>
+<article class="rule-card">
+<div class="rule-icon">💊</div><h3>Лекарства</h3><div class="rule-number">По необходимости</div>
+<p>Для отдельных препаратов действуют особые требования.</p>
+<ul>
+<li>Для некоторых лекарств могут понадобиться рецепт или медицинские документы.</li>
+<li>Для препаратов с контролируемыми веществами предусмотрены специальные правила.</li>
+<li>Проверь правила вывоза конкретного лекарства и требования страны назначения.</li>
+</ul>
+</article>
+<article class="rule-card">
+<div class="rule-icon">🏺</div><h3>Культурные ценности</h3><div class="rule-number">Могут потребоваться разрешения</div>
+<p>Для вывоза отдельных предметов необходимы документы.</p>
+<ul>
+<li>Некоторые старинные предметы искусства.</li>
+<li>Антикварные вещи, имеющие культурное значение.</li>
+<li>Исторические документы и отдельные предметы коллекций.</li>
+</ul>
+<p class="rule-note">Не каждый старый предмет автоматически считается культурной ценностью. Требования зависят от конкретной вещи.</p>
+</article>
+<article class="rule-card">
+<div class="rule-icon">📦</div><h3>Товары и личные вещи</h3><div class="rule-number">Зависит от товара</div>
+<p>Не все вещи можно свободно вывозить за границу.</p>
+<ul>
+<li>Для некоторых товаров действуют запреты или ограничения.</li>
+<li>Для отдельных категорий необходимы разрешительные документы.</li>
+<li>Коммерческие партии могут требовать другого порядка оформления.</li>
+<li>Проверь ограничения для конкретного товара перед поездкой.</li>
+</ul>
+</article>
+</div>
+<div class="rules-warning"><strong>Важно!</strong> Таможенные правила России, правила авиационной безопасности и требования страны назначения — это разные нормы. Разрешение на вывоз из России не означает автоматического разрешения на ввоз в другую страну. Вес багажа и некоторые условия перевозки устанавливает авиакомпания.</div>
+<div class="rules-sources">
+<h3>Официальные источники для проверки правил</h3>
+<a href="https://customs.gov.ru/" target="_blank" rel="noopener">Федеральная таможенная служба</a>
+<a href="https://mintrans.gov.ru/" target="_blank" rel="noopener">Министерство транспорта России</a>
+<a href="https://www.cbr.ru/" target="_blank" rel="noopener">Центральный банк России</a>
+</div>
+</section>
+
+<section class="section section-white" id="helper">
+<div class="section-heading">
+<span class="section-label">ИНТЕРАКТИВНАЯ ПОДСКАЗКА</span>
+<h2>Какой коридор выбрать?</h2>
+<p>Ответь на вопросы. Помощник даст предварительную подсказку, но не заменяет решение таможенного инспектора.</p>
+</div>
+<div class="helper-box">
+<div class="question"><h3>1. Есть ли у тебя товары, которые нужно декларировать?</h3><div class="answers" data-question="q1"><button class="answer" data-value="yes">Да</button><button class="answer" data-value="no">Нет</button><button class="answer" data-value="unsure">Не уверен</button></div></div>
+<div class="question"><h3>2. Есть ли вещи, для вывоза которых нужны разрешения?</h3><div class="answers" data-question="q2"><button class="answer" data-value="yes">Да</button><button class="answer" data-value="no">Нет</button><button class="answer" data-value="unsure">Не уверен</button></div></div>
+<div class="question"><h3>3. Нужно ли декларировать перевозимые деньги или другие предметы?</h3><div class="answers" data-question="q3"><button class="answer" data-value="yes">Да</button><button class="answer" data-value="no">Нет</button><button class="answer" data-value="unsure">Не уверен</button></div></div>
+<button class="helper-submit" onclick="checkCorridor()">Получить подсказку</button>
+<div class="helper-result" id="helperResult"></div>
+</div>
+</section>
+
+<section class="section" id="faq">
+<div class="section-heading"><span class="section-label">ЧАСТЫЕ ВОПРОСЫ</span><h2>Что ещё важно знать?</h2></div>
+<div class="faq-list">
+<div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">Можно ли пройти через зелёный коридор, если я сомневаюсь?<span>＋</span></button><div class="faq-answer">Если не уверен, нужно ли декларировать вещь, обратись к сотруднику таможни до прохождения коридора. Не следует выбирать зелёный коридор наугад.</div></div>
+<div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">Нужно ли декларировать обычные личные вещи?<span>＋</span></button><div class="faq-answer">Обычные вещи для личного пользования обычно не требуют отдельной декларации. Однако для некоторых категорий товаров действуют специальные ограничения.</div></div>
+<div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">Можно ли провезти бутылку воды в ручной клади?<span>＋</span></button><div class="faq-answer">По общему правилу для жидкостей в ручной клади действуют ёмкости не более 100 мл и общий прозрачный пакет объёмом до 1 литра. Исключения предусмотрены для некоторых необходимых лекарств и питания.</div></div>
+<div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">Можно ли вывезти больше 10 тысяч долларов, если задекларировать деньги?<span>＋</span></button><div class="faq-answer">Нет. Декларирование не отменяет действующий запрет на вывоз из России наличной иностранной валюты свыше эквивалента 10 тысяч долларов США на человека.</div></div>
+<div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">Одинаковые ли правила во всех аэропортах?<span>＋</span></button><div class="faq-answer">Основные федеральные требования действуют по всей России, но нормы багажа устанавливают авиакомпании, а организация контроля и отдельные процедуры могут отличаться.</div></div>
+</div>
+</section>
+</main>
+
+<footer>
+<h2>Система двух коридоров</h2>
+<p>Информационный проект о таможенных правилах и перевозке вещей.</p>
+<p>Материалы сайта носят ознакомительный характер. Перед поездкой проверяйте действующие официальные требования.</p>
+<p>© 2026. Информационный проект.</p>
+</footer>
+
+<div class="language-widget">
+<button class="language-main-button" id="languageMainButton" aria-label="Выбрать язык">🌐</button>
+<div class="language-panel" id="languagePanel">
+<div class="language-panel-header">
+<strong>Выберите язык</strong>
+<button class="language-close" id="languageClose" aria-label="Закрыть">×</button>
+</div>
+<div class="language-grid" id="languageGrid"></div>
+<div class="language-status" id="languageStatus">Выбери язык для перевода сайта</div>
+</div>
+</div>
+
+<script>
+/* МОБИЛЬНОЕ МЕНЮ */
+function toggleMenu(){
+ document.getElementById("navLinks").classList.toggle("active");
+}
+
+function closeMenu(){
+ document.getElementById("navLinks").classList.remove("active");
+}
+
+/* ИНТЕРАКТИВНЫЙ ПОМОЩНИК */
+const answers={};
+
+document.querySelectorAll(".answers").forEach(group=>{
+ const question=group.dataset.question;
+
+ group.querySelectorAll(".answer").forEach(button=>{
+  button.addEventListener("click",()=>{
+   group.querySelectorAll(".answer").forEach(item=>{
+    item.classList.remove("selected");
+   });
+
+   button.classList.add("selected");
+   answers[question]=button.dataset.value;
+  });
+ });
+});
+
+function checkCorridor(){
+ const result=document.getElementById("helperResult");
+ const lang = currentLanguage;
+
+ if(!answers.q1||!answers.q2||!answers.q3){
+  result.className="helper-result red-result";
+  result.textContent = translations[lang].helper_alert;
+  return;
+ }
+
+ const needsAttention=Object.values(answers).some(value=>
+  value==="yes"||value==="unsure"
+ );
+
+ if(needsAttention){
+  result.className="helper-result red-result";
+  result.innerHTML="<strong>"+translations[lang].helper_red_title+"</strong><br>"+translations[lang].helper_red_text;
+ }else{
+  result.className="helper-result green-result";
+  result.innerHTML="<strong>"+translations[lang].helper_green_title+"</strong><br>"+translations[lang].helper_green_text;
+ }
+}
+
+/* FAQ */
+function toggleFaq(button){
+ const item=button.parentElement;
+ const isOpen=item.classList.contains("open");
+
+ document.querySelectorAll(".faq-item").forEach(faq=>{
+  faq.classList.remove("open");
+  faq.querySelector(".faq-question span").textContent="＋";
+ });
+
+ if(!isOpen){
+  item.classList.add("open");
+  button.querySelector("span").textContent="−";
+ }
+}
+
+/* =========================================
+   БЫСТРАЯ ОФФЛАЙН СИСТЕМА ПЕРЕВОДА
+   ========================================= */
+
+// Словарь переводов (вшит в код для работы без интернета)
+const translations = {
+ ru: {
+  status: "Выбери язык для перевода сайта",
+  nav: ["О системе", "Коридоры", "Порядок действий", "Правила перевозки", "Помощник", "Вопросы"],
+  hero_eyebrow: "ИНФОРМАЦИОННЫЙ ПРОЕКТ",
+  hero_h1: "Система двух коридоров на таможне",
+  hero_p: "Разбираемся, чем отличаются красный и зелёный коридоры, какие товары нужно декларировать и какие правила важно знать перед вылетом из аэропорта России.",
+  btn_primary: "Узнать о коридорах",
+  btn_outline: "Правила перевозки",
+  about_label: "О СИСТЕМЕ",
+  about_h2: "Что такое система двух коридоров?",
+  about_p: "Это способ организации таможенного контроля, который помогает разделить пассажиров на тех, кому необходимо заявить о перевозимых товарах, и тех, у кого таких товаров нет.",
+  notice_strong: "Обрати внимание:",
+  notice_text: "красный и зелёный коридоры относятся к таможенному контролю. Они не заменяют регистрацию на рейс, паспортный контроль и досмотр службы авиационной безопасности. Не во всех аэропортах и пунктах пропуска организация контроля выглядит одинаково.",
+  corr_label: "ДВА ВАРИАНТА",
+  corr_h2: "Красный и зелёный коридоры",
+  corr_p: "Выбор зависит от того, есть ли у пассажира товары или деньги, которые необходимо декларировать.",
+  red_h3: "Красный коридор",
+  red_p: "Предназначен для пассажиров, которым необходимо заполнить таможенную декларацию или сообщить таможенному инспектору сведения о перевозимых товарах.",
+  green_h3: "Зелёный коридор",
+  green_p: "Предназначен для пассажиров, у которых нет товаров, подлежащих обязательному таможенному декларированию, и которые могут подтвердить это при необходимости.",
+  corr_notice: "Проход через зелёный коридор означает заявление пассажира об отсутствии товаров, подлежащих таможенному декларированию. Если сомневаешься, лучше обратиться к сотруднику таможни до прохождения контроля.",
+  proc_label: "ПОРЯДОК ДЕЙСТВИЙ",
+  proc_h2: "Как проходит таможенный контроль?",
+  proc_p: "Основные этапы, которые полезно знать пассажиру.",
+  steps: [
+   {h:"Подготовка", p:"Проверь багаж, документы и правила вывоза перевозимых вещей."},
+   {h:"Проверка товаров", p:"Определи, есть ли среди вещей предметы, которые нужно декларировать или для которых нужны разрешения."},
+   {h:"Выбор коридора", p:"Если требуется декларация — обратись в красный коридор. Если декларировать нечего — используй зелёный, если он предусмотрен."},
+   {h:"Контроль", p:"При необходимости предъяви товары и документы сотруднику таможни."}
+  ],
+  rules_label: "ПАМЯТКА ПАССАЖИРУ",
+  rules_h2: "Правила перевозки вещей при вылете из России",
+  rules_p: "Основные ограничения на вывоз товаров и перевозку вещей в самолёте из российских аэропортов.",
+  rule_titles: ["Жидкости в ручной клади","Иностранная наличная валюта","Декларирование наличных","Российские рубли","Ручная кладь и багаж","Лекарства","Культурные ценности","Товары и личные вещи"],
+  warning_strong: "Важно!",
+  warning_text: "Таможенные правила России, правила авиационной безопасности и требования страны назначения — это разные нормы. Разрешение на вывоз из России не означает автоматического разрешения на ввоз в другую страну. Вес багажа и некоторые условия перевозки устанавливает авиакомпания.",
+  sources_h3: "Официальные источники для проверки правил",
+  helper_label: "ИНТЕРАКТИВНАЯ ПОДСКАЗКА",
+  helper_h2: "Какой коридор выбрать?",
+  helper_p: "Ответь на вопросы. Помощник даст предварительную подсказку, но не заменяет решение таможенного инспектора.",
+  q1: "1. Есть ли у тебя товары, которые нужно декларировать?",
+  q2: "2. Есть ли вещи, для вывоза которых нужны разрешения?",
+  q3: "3. Нужно ли декларировать перевозимые деньги или другие предметы?",
+  ans_yes: "Да", ans_no: "Нет", ans_unsure: "Не уверен",
+  btn_helper: "Получить подсказку",
+  helper_alert: "Ответь на все три вопроса, чтобы получить подсказку.",
+  helper_red_title: "Обратись в красный коридор или к сотруднику таможни.",
+  helper_red_text: "По твоим ответам есть товары или обстоятельства, которые могут требовать декларирования или дополнительной проверки. Уточни требования до прохождения контроля.",
+  helper_green_title: "Предварительно подходит зелёный коридор.",
+  helper_green_text: "По твоим ответам нет товаров, требующих декларирования. Перед проходом всё равно проверь актуальные ограничения и требования к вывозу.",
+  faq_label: "ЧАСТЫЕ ВОПРОСЫ",
+  faq_h2: "Что ещё важно знать?",
+  footer_h2: "Система двух коридоров",
+  footer_p1: "Информационный проект о таможенных правилах и перевозке вещей.",
+  footer_p2: "Материалы сайта носят ознакомительный характер. Перед поездкой проверяйте действующие официальные требования.",
+  footer_p3: "© 2026. Информационный проект."
+ },
+ en: {
+  status: "Select language for site translation",
+  nav: ["About System", "Corridors", "Procedure", "Carriage Rules", "Helper", "FAQ"],
+  hero_eyebrow: "INFORMATION PROJECT",
+  hero_h1: "Two-Channel Customs Control System",
+  hero_p: "Understanding the difference between Red and Green channels, which goods must be declared, and what rules to know before flying from a Russian airport.",
+  btn_primary: "Learn about corridors",
+  btn_outline: "Carriage rules",
+  about_label: "ABOUT THE SYSTEM",
+  about_h2: "What is the two-channel system?",
+  about_p: "It is a method of organizing customs control that helps separate passengers into those who need to declare goods and those who do not.",
+  notice_strong: "Note:",
+  notice_text: "Red and Green channels relate to customs control. They do not replace flight check-in, passport control, or aviation security screening. Control organization may vary across airports.",
+  corr_label: "TWO OPTIONS",
+  corr_h2: "Red and Green Channels",
+  corr_p: "The choice depends on whether the passenger has goods or money that must be declared.",
+  red_h3: "Red Channel",
+  red_p: "Intended for passengers who need to fill out a customs declaration or report information about transported goods to a customs inspector.",
+  green_h3: "Green Channel",
+  green_p: "Intended for passengers who have no goods subject to mandatory customs declaration and can confirm this if necessary.",
+  corr_notice: "Passing through the Green channel implies a statement by the passenger that they have no goods subject to customs declaration. If in doubt, consult a customs officer before passing control.",
+  proc_label: "PROCEDURE",
+  proc_h2: "How does customs control work?",
+  proc_p: "Key stages useful for passengers to know.",
+  steps: [
+   {h:"Preparation", p:"Check your luggage, documents, and export rules for carried items."},
+   {h:"Check Goods", p:"Determine if any items require declaration or special permits."},
+   {h:"Choose Channel", p:"If declaration is required, go to the Red channel. If nothing to declare, use the Green channel if available."},
+   {h:"Control", p:"Present goods and documents to a customs officer if necessary."}
+  ],
+  rules_label: "PASSENGER MEMO",
+  rules_h2: "Rules for carrying items when departing Russia",
+  rules_p: "Main restrictions on exporting goods and carrying items on planes from Russian airports.",
+  rule_titles: ["Liquids in Hand Luggage","Foreign Cash Currency","Cash Declaration","Russian Rubles","Hand Luggage & Baggage","Medicines","Cultural Values","Goods & Personal Items"],
+  warning_strong: "Important!",
+  warning_text: "Russian customs rules, aviation security rules, and destination country requirements are different norms. Permission to export from Russia does not automatically mean permission to import into another country. Baggage weight limits are set by the airline.",
+  sources_h3: "Official sources for checking rules",
+  helper_label: "INTERACTIVE HINT",
+  helper_h2: "Which channel to choose?",
+  helper_p: "Answer the questions. The helper gives a preliminary hint but does not replace the customs inspector's decision.",
+  q1: "1. Do you have goods that need to be declared?",
+  q2: "2. Do you have items requiring permits for export?",
+  q3: "3. Do you need to declare carried money or other items?",
+  ans_yes: "Yes", ans_no: "No", ans_unsure: "Not sure",
+  btn_helper: "Get Hint",
+  helper_alert: "Answer all three questions to get a hint.",
+  helper_red_title: "Go to the Red channel or consult a customs officer.",
+  helper_red_text: "Your answers suggest goods or circumstances that may require declaration or additional checks. Clarify requirements before passing control.",
+  helper_green_title: "The Green channel is likely suitable.",
+  helper_green_text: "Your answers indicate no goods requiring declaration. Still, check current restrictions and export requirements before passing.",
+  faq_label: "FAQ",
+  faq_h2: "What else is important to know?",
+  footer_h2: "Two-Channel System",
+  footer_p1: "Information project about customs rules and carriage of items.",
+  footer_p2: "Site materials are for informational purposes only. Check current official requirements before traveling.",
+  footer_p3: "© 2026. Information Project."
+ },
+ de: {
+  status: "Sprache für die Übersetzung wählen",
+  nav: ["Über das System", "Korridore", "Ablauf", "Beförderungsregeln", "Hilfe", "Fragen"],
+  hero_eyebrow: "INFORMATIONSPROJEKT",
+  hero_h1: "Zwei-Korridor-System am Zoll",
+  hero_p: "Wir klären die Unterschiede zwischen dem roten und grünen Korridor, welche Waren deklariert werden müssen und welche Regeln vor dem Abflug aus Russland wichtig sind.",
+  btn_primary: "Mehr über Korridore",
+  btn_outline: "Beförderungsregeln",
+  about_label: "ÜBER DAS SYSTEM",
+  about_h2: "Was ist das Zwei-Korridor-System?",
+  about_p: "Es ist eine Methode der Zollkontrolle, die Passagiere in diejenigen unterteilt, die Waren anmelden müssen, und diejenigen, die dies nicht tun.",
+  notice_strong: "Achtung:",
+  notice_text: "Rote und grüne Korridore beziehen sich auf die Zollkontrolle. Sie ersetzen nicht den Check-in, die Passkontrolle oder die Sicherheitskontrolle. Die Organisation kann an verschiedenen Flughäfen unterschiedlich sein.",
+  corr_label: "ZWEI OPTIONEN",
+  corr_h2: "Roter und grüner Korridor",
+  corr_p: "Die Wahl hängt davon ab, ob der Passagier Waren oder Geld hat, die deklariert werden müssen.",
+  red_h3: "Roter Korridor",
+  red_p: "Für Passagiere, die eine Zollerklärung ausfüllen oder dem Zollbeamten Informationen über transportierte Waren mitteilen müssen.",
+  green_h3: "Grüner Korridor",
+  green_p: "Für Passagiere, die keine zollpflichtigen Waren haben und dies bei Bedarf bestätigen können.",
+  corr_notice: "Das Durchqueren des grünen Korridors bedeutet die Erklärung des Passagiers, dass er keine zollpflichtigen Waren hat. Im Zweifel wenden Sie sich vor der Kontrolle an einen Zollbeamten.",
+  proc_label: "ABLAUF",
+  proc_h2: "Wie läuft die Zollkontrolle ab?",
+  proc_p: "Wichtige Schritte, die für Passagiere nützlich sind.",
+  steps: [
+   {h:"Vorbereitung", p:"Prüfen Sie Gepäck, Dokumente und Ausfuhrbestimmungen."},
+   {h:"Warenprüfung", p:"Stellen Sie fest, ob Artikel deklariert oder genehmigt werden müssen."},
+   {h:"Korridorwahl", p:"Wenn eine Anmeldung erforderlich ist, gehen Sie zum roten Korridor. Wenn nichts anzumelden ist, nutzen Sie den grünen Korridor."},
+   {h:"Kontrolle", p:"Legen Sie Waren und Dokumente bei Bedarf einem Zollbeamten vor."}
+  ],
+  rules_label: "MERKBLATT FÜR PASSAGIERE",
+  rules_h2: "Regeln für die Mitnahme von Gegenständen bei Ausreise aus Russland",
+  rules_p: "Wichtige Einschränkungen für die Ausfuhr von Waren und die Mitnahme im Flugzeug.",
+  rule_titles: ["Flüssigkeiten im Handgepäck","Ausländische Bargeldwährung","Bargeldanmeldung","Russische Rubel","Handgepäck & Gepäck","Medikamente","Kulturgüter","Waren & persönliche Gegenstände"],
+  warning_strong: "Wichtig!",
+  warning_text: "Russische Zollvorschriften, Luftsicherheitsregeln und Anforderungen des Ziellandes sind unterschiedliche Normen. Die Ausfuhrgenehmigung aus Russland bedeutet nicht automatisch die Einfuhrgenehmigung in ein anderes Land. Gepäckgewicht wird von der Fluggesellschaft festgelegt.",
+  sources_h3: "Offizielle Quellen zur Überprüfung der Regeln",
+  helper_label: "INTERAKTIVER HINWEIS",
+  helper_h2: "Welchen Korridor wählen?",
+  helper_p: "Beantworten Sie die Fragen. Der Helfer gibt einen vorläufigen Hinweis, ersetzt aber nicht die Entscheidung des Zollbeamten.",
+  q1: "1. Haben Sie Waren, die deklariert werden müssen?",
+  q2: "2. Haben Sie Gegenstände, für die Ausfuhrgenehmigungen erforderlich sind?",
+  q3: "3. Müssen mitgeführtes Geld oder andere Gegenstände angemeldet werden?",
+  ans_yes: "Ja", ans_no: "Nein", ans_unsure: "Nicht sicher",
+  btn_helper: "Hinweis erhalten",
+  helper_alert: "Beantworten Sie alle drei Fragen, um einen Hinweis zu erhalten.",
+  helper_red_title: "Gehen Sie zum roten Korridor oder sprechen Sie mit einem Zollbeamten.",
+  helper_red_text: "Ihre Antworten deuten auf Waren oder Umstände hin, die eine Anmeldung oder zusätzliche Prüfung erfordern könnten.",
+  helper_green_title: "Der grüne Korridor ist wahrscheinlich geeignet.",
+  helper_green_text: "Ihre Antworten deuten darauf hin, dass keine anmeldungspflichtigen Waren vorhanden sind. Prüfen Sie dennoch aktuelle Einschränkungen.",
+  faq_label: "HÄUFIGE FRAGEN",
+  faq_h2: "Was ist noch wichtig zu wissen?",
+  footer_h2: "Zwei-Korridor-System",
+  footer_p1: "Informationsprojekt über Zollvorschriften und Beförderung von Gegenständen.",
+  footer_p2: "Materialien dienen nur zu Informationszwecken. Prüfen Sie vor der Reise die aktuellen offiziellen Anforderungen.",
+  footer_p3: "© 2026. Informationsprojekt."
+ },
+ fr: {
+  status: "Choisissez la langue pour la traduction",
+  nav: ["À propos", "Couloirs", "Procédure", "Règles de transport", "Aide", "Questions"],
+  hero_eyebrow: "PROJET D'INFORMATION",
+  hero_h1: "Système des deux couloirs à la douane",
+  hero_p: "Comprendre la différence entre les couloirs rouge et vert, quels biens déclarer et quelles règles connaître avant de quitter un aéroport russe.",
+  btn_primary: "En savoir plus sur les couloirs",
+  btn_outline: "Règles de transport",
+  about_label: "À PROPOS DU SYSTÈME",
+  about_h2: "Qu'est-ce que le système des deux couloirs ?",
+  about_p: "C'est une méthode d'organisation du contrôle douanier qui aide à séparer les passagers devant déclarer des marchandises de ceux qui n'en ont pas.",
+  notice_strong: "Attention :",
+  notice_text: "Les couloirs rouge et vert relèvent du contrôle douanier. Ils ne remplacent pas l'enregistrement, le contrôle des passeports ou la sécurité aérienne. L'organisation peut varier selon les aéroports.",
+  corr_label: "DEUX OPTIONS",
+  corr_h2: "Couloirs rouge et vert",
+  corr_p: "Le choix dépend de si le passager a des biens ou de l'argent à déclarer.",
+  red_h3: "Couloir Rouge",
+  red_p: "Destiné aux passagers qui doivent remplir une déclaration en douane ou informer l'inspecteur des marchandises transportées.",
+  green_h3: "Couloir Vert",
+  green_p: "Destiné aux passagers qui n'ont pas de marchandises soumises à déclaration obligatoire et peuvent le confirmer si nécessaire.",
+  corr_notice: "Passer par le couloir vert signifie que le passager déclare ne pas avoir de marchandises à déclarer. En cas de doute, consultez un agent des douanes avant le contrôle.",
+  proc_label: "PROCÉDURE",
+  proc_h2: "Comment se déroule le contrôle douanier ?",
+  proc_p: "Étapes clés utiles aux passagers.",
+  steps: [
+   {h:"Préparation", p:"Vérifiez vos bagages, documents et règles d'exportation."},
+   {h:"Vérification", p:"Déterminez si des articles nécessitent une déclaration ou des permis."},
+   {h:"Choix du couloir", p:"Si une déclaration est requise, allez au couloir rouge. Sinon, utilisez le couloir vert."},
+   {h:"Contrôle", p:"Présentez les marchandises et documents à un agent des douanes si nécessaire."}
+  ],
+  rules_label: "MÉMO PASSAGER",
+  rules_h2: "Règles de transport lors du départ de Russie",
+  rules_p: "Principales restrictions sur l'exportation de biens et le transport en avion depuis les aéroports russes.",
+  rule_titles: ["Liquides en cabine","Devises étrangères en espèces","Déclaration d'espèces","Roubles russes","Bagages à main & soute","Médicaments","Biens culturels","Marchandises & effets personnels"],
+  warning_strong: "Important !",
+  warning_text: "Les règles douanières russes, la sécurité aérienne et les exigences du pays de destination sont différentes. L'autorisation d'exportation depuis la Russie n'implique pas automatiquement l'autorisation d'importation ailleurs. Le poids des bagages est fixé par la compagnie aérienne.",
+  sources_h3: "Sources officielles pour vérifier les règles",
+  helper_label: "AIDE INTERACTIVE",
+  helper_h2: "Quel couloir choisir ?",
+  helper_p: "Répondez aux questions. L'aide donne une indication préliminaire mais ne remplace pas la décision de l'inspecteur.",
+  q1: "1. Avez-vous des biens à déclarer ?",
+  q2: "2. Avez-vous des objets nécessitant des permis d'exportation ?",
+  q3: "3. Devez-vous déclarer l'argent transporté ou d'autres objets ?",
+  ans_yes: "Oui", ans_no: "Non", ans_unsure: "Pas sûr",
+  btn_helper: "Obtenir une indication",
+  helper_alert: "Répondez aux trois questions pour obtenir une indication.",
+  helper_red_title: "Allez au couloir rouge ou consultez un agent.",
+  helper_red_text: "Vos réponses suggèrent des biens ou circonstances pouvant nécessiter une déclaration ou une vérification supplémentaire.",
+  helper_green_title: "Le couloir vert est probablement adapté.",
+  helper_green_text: "Vos réponses indiquent qu'aucun bien ne nécessite de déclaration. Vérifiez tout de même les restrictions actuelles.",
+  faq_label: "QUESTIONS FRÉQUENTES",
+  faq_h2: "Que faut-il savoir d'autre ?",
+  footer_h2: "Système des deux couloirs",
+  footer_p1: "Projet d'information sur les règles douanières et le transport de biens.",
+  footer_p2: "Les matériaux sont à titre informatif uniquement. Vérifiez les exigences officielles avant de voyager.",
+  footer_p3: "© 2026. Projet d'information."
+ },
+ es: {
+  status: "Elige el idioma para la traducción",
+  nav: ["Sobre el sistema", "Pasillos", "Procedimiento", "Reglas de transporte", "Ayuda", "Preguntas"],
+  hero_eyebrow: "PROYECTO INFORMATIVO",
+  hero_h1: "Sistema de dos pasillos en la aduana",
+  hero_p: "Entendemos las diferencias entre los pasillos rojo y verde, qué bienes declarar y qué reglas saber antes de volar desde un aeropuerto ruso.",
+  btn_primary: "Saber más sobre pasillos",
+  btn_outline: "Reglas de transporte",
+  about_label: "SOBRE EL SISTEMA",
+  about_h2: "¿Qué es el sistema de dos pasillos?",
+  about_p: "Es un método de organización del control aduanero que ayuda a separar a los pasajeros que deben declarar mercancías de los que no.",
+  notice_strong: "Atención:",
+  notice_text: "Los pasillos rojo y verde pertenecen al control aduanero. No sustituyen al check-in, control de pasaportes o seguridad aérea. La organización puede variar según el aeropuerto.",
+  corr_label: "DOS OPCIONES",
+  corr_h2: "Pasillos rojo y verde",
+  corr_p: "La elección depende de si el pasajero tiene bienes o dinero que deban declararse.",
+  red_h3: "Pasillo Rojo",
+  red_p: "Para pasajeros que deben llenar una declaración de aduana o informar al inspector sobre las mercancías transportadas.",
+  green_h3: "Pasillo Verde",
+  green_p: "Para pasajeros que no tienen mercancías sujetas a declaración obligatoria y pueden confirmarlo si es necesario.",
+  corr_notice: "Pasar por el pasillo verde implica la declaración del pasajero de no tener mercancías sujetas a declaración. Si duda, consulte a un agente de aduanas antes del control.",
+  proc_label: "PROCEDIMIENTO",
+  proc_h2: "¿Cómo funciona el control aduanero?",
+  proc_p: "Etapas clave útiles para los pasajeros.",
+  steps: [
+   {h:"Preparación", p:"Revise su equipaje, documentos y normas de exportación."},
+   {h:"Revisión", p:"Determine si algún artículo requiere declaración o permisos."},
+   {h:"Elección", p:"Si se requiere declaración, vaya al pasillo rojo. Si no, use el pasillo verde."},
+   {h:"Control", p:"Presente mercancías y documentos a un agente de aduanas si es necesario."}
+  ],
+  rules_label: "MEMORÁNDUM PARA PASAJEROS",
+  rules_h2: "Reglas de transporte al salir de Rusia",
+  rules_p: "Principales restricciones a la exportación de bienes y transporte en avión desde aeropuertos rusos.",
+  rule_titles: ["Líquidos en equipaje de mano","Divisas extranjeras en efectivo","Declaración de efectivo","Rublos rusos","Equipaje de mano y facturado","Medicamentos","Bienes culturales","Mercancías y efectos personales"],
+  warning_strong: "¡Importante!",
+  warning_text: "Las normas aduaneras rusas, la seguridad aérea y los requisitos del país de destino son diferentes. El permiso de exportación desde Rusia no implica automáticamente permiso de importación en otro país. El peso del equipaje lo fija la aerolínea.",
+  sources_h3: "Fuentes oficiales para verificar normas",
+  helper_label: "AYUDA INTERACTIVA",
+  helper_h2: "¿Qué pasillo elegir?",
+  helper_p: "Responda las preguntas. La ayuda da una indicación preliminar pero no sustituye la decisión del inspector.",
+  q1: "1. ¿Tiene bienes que deban declararse?",
+  q2: "2. ¿Tiene objetos que requieran permisos de exportación?",
+  q3: "3. ¿Debe declarar el dinero transportado u otros objetos?",
+  ans_yes: "Sí", ans_no: "No", ans_unsure: "No estoy seguro",
+  btn_helper: "Obtener indicación",
+  helper_alert: "Responda las tres preguntas para obtener una indicación.",
+  helper_red_title: "Vaya al pasillo rojo o consulte a un agente.",
+  helper_red_text: "Sus respuestas sugieren bienes o circunstancias que podrían requerir declaración o verificación adicional.",
+  helper_green_title: "El pasillo verde es probablemente adecuado.",
+  helper_green_text: "Sus respuestas indican que no hay bienes que requieran declaración. Aun así, verifique las restricciones actuales.",
+  faq_label: "PREGUNTAS FRECUENTES",
+  faq_h2: "¿Qué más es importante saber?",
+  footer_h2: "Sistema de dos pasillos",
+  footer_p1: "Proyecto informativo sobre normas aduaneras y transporte de bienes.",
+  footer_p2: "Los materiales son solo informativos. Verifique los requisitos oficiales antes de viajar.",
+  footer_p3: "© 2026. Proyecto informativo."
+ },
+ zh: {
+  status: "选择网站翻译语言",
+  nav: ["关于系统", "通道", "流程", "运输规则", "助手", "常见问题"],
+  hero_eyebrow: "信息项目",
+  hero_h1: "海关双通道系统",
+  hero_p: "了解红色和绿色通道的区别，哪些物品需要申报，以及从俄罗斯机场起飞前需要了解的重要规则。",
+  btn_primary: "了解通道",
+  btn_outline: "运输规则",
+  about_label: "关于系统",
+  about_h2: "什么是双通道系统？",
+  about_p: "这是一种海关监管组织方式，有助于将需要申报物品的乘客与没有此类物品的乘客分开。",
+  notice_strong: "注意：",
+  notice_text: "红色和绿色通道属于海关监管。它们不能替代航班值机、护照检查或航空安全检查。不同机场的监管组织可能有所不同。",
+  corr_label: "两种选择",
+  corr_h2: "红色和绿色通道",
+  corr_p: "选择取决于乘客是否有需要申报的物品或现金。",
+  red_h3: "红色通道",
+  red_p: "适用于需要填写海关申报表或向海关检查员报告运输物品信息的乘客。",
+  green_h3: "绿色通道",
+  green_p: "适用于没有必须海关申报物品的乘客，并能在必要时确认这一点。",
+  corr_notice: "通过绿色通道意味着乘客声明没有需要海关申报的物品。如果有疑问，最好在通过检查前咨询海关工作人员。",
+  proc_label: "操作流程",
+  proc_h2: "海关检查如何进行？",
+  proc_p: "乘客需要了解的主要步骤。",
+  steps: [
+   {h:"准备", p:"检查行李、文件和携带物品的出口规定。"},
+   {h:"物品检查", p:"确定是否有需要申报或许可的物品。"},
+   {h:"选择通道", p:"如果需要申报，请走红色通道。如果没有需要申报的，请使用绿色通道。"},
+   {h:"检查", p:"如有必要，向海关工作人员出示物品和文件。"}
+  ],
+  rules_label: "乘客须知",
+  rules_h2: "从俄罗斯出发时的物品运输规则",
+  rules_p: "从俄罗斯机场乘坐飞机出口物品和携带物品的主要限制。",
+  rule_titles: ["随身行李中的液体","外币现金","现金申报","俄罗斯卢布","随身行李和托运行李","药品","文化财产","商品和个人物品"],
+  warning_strong: "重要！",
+  warning_text: "俄罗斯海关规定、航空安全规则和目的地国家要求是不同的规范。允许从俄罗斯出口并不自动意味着允许进入其他国家。行李重量限制由航空公司设定。",
+  sources_h3: "查询规则的官方来源",
+  helper_label: "互动提示",
+  helper_h2: "选择哪个通道？",
+  helper_p: "回答问题。助手提供初步提示，但不能取代海关检查员的决定。",
+  q1: "1. 你有需要申报的物品吗？",
+  q2: "2. 你有需要出口许可证的物品吗？",
+  q3: "3. 你需要申报携带的现金或其他物品吗？",
+  ans_yes: "是", ans_no: "否", ans_unsure: "不确定",
+  btn_helper: "获取提示",
+  helper_alert: "回答所有三个问题以获取提示。",
+  helper_red_title: "前往红色通道或咨询海关工作人员。",
+  helper_red_text: "你的回答表明可能有需要申报或额外检查的物品或情况。在通过检查前明确要求。",
+  helper_green_title: "绿色通道可能适合你。",
+  helper_green_text: "你的回答表明没有需要申报的物品。尽管如此，请在通过前检查当前的限制和出口要求。",
+  faq_label: "常见问题",
+  faq_h2: "还有什么重要的？",
+  footer_h2: "双通道系统",
+  footer_p1: "关于海关规则和物品运输的信息项目。",
+  footer_p2: "网站材料仅供参考。旅行前请查看最新的官方要求。",
+  footer_p3: "© 2026. 信息项目。"
+ }
+};
+
+const languages=[
+ {code:"ru",flag:"🇷🇺",name:"Русский"},
+ {code:"en",flag:"🇬🇧",name:"English"},
+ {code:"de",flag:"🇩🇪",name:"Deutsch"},
+ {code:"fr",flag:"🇫🇷",name:"Français"},
+ {code:"es",flag:"🇪🇸",name:"Español"},
+ {code:"zh",flag:"🇨🇳",name:"中文"}
+];
+
+const languageGrid=document.getElementById("languageGrid");
+const languagePanel=document.getElementById("languagePanel");
+const languageStatus=document.getElementById("languageStatus");
+
+let currentLanguage="ru";
+
+/* СОЗДАНИЕ КНОПОК ЯЗЫКОВ */
+languages.forEach(language=>{
+ const button=document.createElement("button");
+ button.className="language-option";
+ button.textContent=language.flag + " " + language.name;
+ button.title=language.name;
+ button.setAttribute("aria-label",language.name);
+ button.dataset.language=language.code;
+
+ if(language.code==="ru"){
+  button.classList.add("active");
+ }
+
+ button.addEventListener("click",()=>{
+  changeLanguage(language.code);
+ });
+
+ languageGrid.appendChild(button);
+});
+
+/* ОТКРЫТИЕ И ЗАКРЫТИЕ ПАНЕЛИ */
+document.getElementById("languageMainButton").addEventListener("click",()=>{
+ languagePanel.classList.toggle("open");
+});
+
+document.getElementById("languageClose").addEventListener("click",()=>{
+ languagePanel.classList.remove("open");
+});
+
+/* ФУНКЦИЯ ПРИМЕНЕНИЯ ПЕРЕВОДА */
+function applyTranslation(langCode) {
+ const t = translations[langCode];
+ if (!t) return;
+
+ // Обновляем статус
+ languageStatus.textContent = t.status;
+ document.documentElement.lang = langCode;
+
+ // Навигация
+ const navLinks = document.querySelectorAll(".nav-links a");
+ navLinks.forEach((link, index) => {
+  if (t.nav[index]) link.textContent = t.nav[index];
+ });
+
+ // Hero секция
+ document.querySelector(".eyebrow").textContent = t.hero_eyebrow;
+ document.querySelector(".hero h1").textContent = t.hero_h1;
+ document.querySelector(".hero p").textContent = t.hero_p;
+ document.querySelector(".button-primary").textContent = t.btn_primary;
+ document.querySelector(".button-outline").textContent = t.btn_outline;
+
+ // About секция
+ document.querySelector("#about .section-label").textContent = t.about_label;
+ document.querySelector("#about h2").textContent = t.about_h2;
+ document.querySelector("#about p").textContent = t.about_p;
+ 
+ // Notice в About
+ const aboutNoticeStrong = document.querySelector("#about .notice strong");
+ if(aboutNoticeStrong) aboutNoticeStrong.textContent = t.notice_strong;
+ const aboutNoticeText = document.querySelector("#about .notice");
+ // Сохраняем strong, меняем остальной текст
+ if(aboutNoticeText) {
+    const strongHTML = aboutNoticeStrong.outerHTML;
+    aboutNoticeText.innerHTML = strongHTML + " " + t.notice_text;
+ }
+
+ // Corridors секция
+ document.querySelector("#corridors .section-label").textContent = t.corr_label;
+ document.querySelector("#corridors h2").textContent = t.corr_h2;
+ document.querySelector("#corridors > p").textContent = t.corr_p;
+ 
+ document.querySelector(".red h3").textContent = t.red_h3;
+ document.querySelector(".red p").textContent = t.red_p;
+ document.querySelector(".green h3").textContent = t.green_h3;
+ document.querySelector(".green p").textContent = t.green_p;
+ 
+ const corrNotice = document.querySelector("#corridors .notice");
+ if(corrNotice) corrNotice.textContent = t.corr_notice;
+
+ // Process секция
+ document.querySelector("#process .section-label").textContent = t.proc_label;
+ document.querySelector("#process h2").textContent = t.proc_h2;
+ document.querySelector("#process > p").textContent = t.proc_p;
+ 
+ const steps = document.querySelectorAll(".step");
+ steps.forEach((step, index) => {
+  if (t.steps[index]) {
+   step.querySelector("h3").textContent = t.steps[index].h;
+   step.querySelector("p").textContent = t.steps[index].p;
+  }
+ });
+
+ // Rules секция
+ document.querySelector("#rules .section-label").textContent = t.rules_label;
+ document.querySelector("#rules h2").textContent = t.rules_h2;
+ document.querySelector("#rules > p").textContent = t.rules_p;
+ 
+ const ruleCards = document.querySelectorAll(".rule-card");
+ ruleCards.forEach((card, index) => {
+  if (t.rule_titles[index]) {
+   card.querySelector("h3").textContent = t.rule_titles[index];
+  }
+ });
+
+ const warningStrong = document.querySelector(".rules-warning strong");
+ if(warningStrong) warningStrong.textContent = t.warning_strong;
+ const warningBox = document.querySelector(".rules-warning");
+ if(warningBox) {
+     const strongHTML = warningStrong.outerHTML;
+     warningBox.innerHTML = strongHTML + " " + t.warning_text;
+ }
+ 
+ document.querySelector(".rules-sources h3").textContent = t.sources_h3;
+
+ // Helper секция
+ document.querySelector("#helper .section-label").textContent = t.helper_label;
+ document.querySelector("#helper h2").textContent = t.helper_h2;
+ document.querySelector("#helper > p").textContent = t.helper_p;
+ 
+ const questions = document.querySelectorAll(".question h3");
+ questions[0].textContent = t.q1;
+ questions[1].textContent = t.q2;
+ questions[2].textContent = t.q3;
+ 
+ const answersBtns = document.querySelectorAll(".answer");
+ // Группы кнопок повторяются, обновляем по тексту
+ let btnIndex = 0;
+ document.querySelectorAll(".answers").forEach(group => {
+     const buttons = group.querySelectorAll("button");
+     buttons[0].textContent = t.ans_yes;
+     buttons[1].textContent = t.ans_no;
+     buttons[2].textContent = t.ans_unsure;
+ });
+
+ document.querySelector(".helper-submit").textContent = t.btn_helper;
+
+ // FAQ секция
+ document.querySelector("#faq .section-label").textContent = t.faq_label;
+ document.querySelector("#faq h2").textContent = t.faq_h2;
+ 
+ // Footer
+ document.querySelector("footer h2").textContent = t.footer_h2;
+ const footerPs = document.querySelectorAll("footer p");
+ footerPs[0].textContent = t.footer_p1;
+ footerPs[1].textContent = t.footer_p2;
+ footerPs[2].textContent = t.footer_p3;
+}
+
+/* ПЕРЕКЛЮЧЕНИЕ ЯЗЫКА */
+function changeLanguage(code){
+ currentLanguage = code;
+
+ document.querySelectorAll(".language-option").forEach(button=>{
+  button.classList.toggle("active", button.dataset.language === code);
+ });
+
+ applyTranslation(code);
+ 
+ // Закрываем панель после выбора
+ languagePanel.classList.remove("open");
+}
+</script>
+
+</body>
+</html>
